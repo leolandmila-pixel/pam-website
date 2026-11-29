@@ -87,7 +87,7 @@ const articleSchema = {
       name: 'PAM - Parental Admin Manager',
       url: 'https://parentaladminmanager.com',
       applicationCategory: 'LifestyleApplication',
-      operatingSystem: 'iOS, Android',
+      operatingSystem: 'iOS',
     },
   ],
 }

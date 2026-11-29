@@ -14,7 +14,7 @@ type Tier = {
 
 const tiers: Tier[] = [
   {
-    name: 'Single',
+    name: 'Plus',
     monthly: '$14.99',
     yearlyTotal: '$144.99',
     yearlyPerMonth: '$12.08',

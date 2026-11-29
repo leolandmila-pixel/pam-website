@@ -49,21 +49,21 @@ export default function TermsPage() {
 
           <div className="privacy-section">
             <h2>3. Subscription Plans</h2>
-            <p>PAM is available on a subscription basis. The following plans are currently offered:</p>
+            <p>PAM includes a free plan with no time limit, covering one child profile, the Smart Checklist, daily tracking, the voice assistant and up to 20 memories. The following paid subscription plans are also offered:</p>
             <div className="terms-pricing-grid">
               <div className="terms-pricing-card">
                 <h3>Monthly</h3>
                 <ul>
-                  <li><span>Single</span><span>$14.99/mo</span></li>
-                  <li><span>Two</span><span>$24.99/mo</span></li>
+                  <li><span>Plus</span><span>$14.99/mo</span></li>
+                  <li><span>Couple</span><span>$24.99/mo</span></li>
                   <li><span>Family</span><span>$29.99/mo</span></li>
                 </ul>
               </div>
               <div className="terms-pricing-card terms-pricing-card--annual">
                 <h3 style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>Annual <span className="terms-savings-badge" style={{ margin: 0 }}>Save 2 months</span></h3>
                 <ul>
-                  <li><span>Single</span><span>$144.99/yr</span></li>
-                  <li><span>Two</span><span>$239.99/yr</span></li>
+                  <li><span>Plus</span><span>$144.99/yr</span></li>
+                  <li><span>Couple</span><span>$239.99/yr</span></li>
                   <li><span>Family</span><span>$289.99/yr</span></li>
                 </ul>
               </div>

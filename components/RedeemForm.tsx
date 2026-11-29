@@ -162,7 +162,7 @@ export default function RedeemForm({ initialCode = '' }: { initialCode?: string 
           </div>
         </div>
         <p className="redeem-new">
-          <strong>New to PAM?</strong> Download it from the App Store or Google Play and create a free account first.
+          <strong>New to PAM?</strong> Download it from the App Store and create a free account first.
           When it asks you to choose a plan, pick <strong>PAM Free</strong>: your gift upgrades you.
         </p>
       </fieldset>

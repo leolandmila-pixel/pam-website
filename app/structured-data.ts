@@ -56,21 +56,58 @@ export const mobileAppSchema = {
     'PAM is an Australian parenting app that takes the mental load off parents. It combines a smart checklist pre-loaded with Australian milestones (MCH visits, immunisations, Centrelink), a shared daily baby tracker for feeds, sleep and nappies, family health information storage, and memory keeping - all shared in real time with a partner or carer.',
   applicationCategory: 'LifestyleApplication',
   applicationSubCategory: 'Parenting',
-  operatingSystem: 'iOS, Android',
+  // Android is built but not yet published on Google Play. At Play launch, change this to
+  // 'iOS, Android' and add the Android devices back to availableOnDevice below.
+  operatingSystem: 'iOS',
   offers: [
     {
       '@type': 'Offer',
-      name: 'Individual Plan',
-      price: '9.99',
+      name: 'Free',
+      price: '0',
+      priceCurrency: 'AUD',
+      description: 'One child profile, Smart Checklist, daily tracking, voice assistant, up to 20 memories.',
+    },
+    {
+      '@type': 'Offer',
+      name: 'Plus',
+      price: '14.99',
       priceCurrency: 'AUD',
       priceSpecification: { '@type': 'UnitPriceSpecification', billingDuration: 'P1M' },
     },
     {
       '@type': 'Offer',
-      name: 'Family Plan',
-      price: '14.99',
+      name: 'Plus (annual)',
+      price: '144.99',
+      priceCurrency: 'AUD',
+      priceSpecification: { '@type': 'UnitPriceSpecification', billingDuration: 'P1Y' },
+    },
+    {
+      '@type': 'Offer',
+      name: 'Couple',
+      price: '24.99',
       priceCurrency: 'AUD',
       priceSpecification: { '@type': 'UnitPriceSpecification', billingDuration: 'P1M' },
+    },
+    {
+      '@type': 'Offer',
+      name: 'Couple (annual)',
+      price: '239.99',
+      priceCurrency: 'AUD',
+      priceSpecification: { '@type': 'UnitPriceSpecification', billingDuration: 'P1Y' },
+    },
+    {
+      '@type': 'Offer',
+      name: 'Family',
+      price: '29.99',
+      priceCurrency: 'AUD',
+      priceSpecification: { '@type': 'UnitPriceSpecification', billingDuration: 'P1M' },
+    },
+    {
+      '@type': 'Offer',
+      name: 'Family (annual)',
+      price: '289.99',
+      priceCurrency: 'AUD',
+      priceSpecification: { '@type': 'UnitPriceSpecification', billingDuration: 'P1Y' },
     },
   ],
   featureList: [
@@ -87,7 +124,7 @@ export const mobileAppSchema = {
   publisher: organizationSchema,
   inLanguage: 'en-AU',
   countryOfOrigin: { '@type': 'Country', name: 'Australia' },
-  availableOnDevice: ['iPhone', 'iPad', 'Android Phone', 'Android Tablet'],
+  availableOnDevice: ['iPhone', 'iPad'],
 }
 
 // WebSite schema with SearchAction - enables sitelinks search box in Google

@@ -276,9 +276,9 @@ export const parentalLeaveCalculatorMetadata: Metadata = {
 }
 
 export const pricingMetadata: Metadata = {
-  title: 'PAM Pricing - Plans From $14.99/Month',
+  title: 'PAM Pricing - Free Plan or From $14.99/Month',
   description:
-    'Simple, transparent PAM pricing - Free plan plus Single, Couple and Family plans from $14.99/month. No lock-in contracts, cancel anytime.',
+    'Simple, transparent PAM pricing - start on the free plan and keep it as long as you like, or upgrade to Plus, Couple or Family from $14.99/month. No lock-in contracts, cancel anytime.',
   alternates: { canonical: 'https://parentaladminmanager.com/pricing' },
   openGraph: { ...baseMetadata.openGraph, title: 'PAM Pricing', url: 'https://parentaladminmanager.com/pricing' },
 }

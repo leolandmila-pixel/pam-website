@@ -17,7 +17,7 @@ export const faqItems: FaqItem[] = [
   {
     cat: 'getting-started',
     q: 'How do I get started?',
-    a: 'Download PAM from the App Store or Google Play, create your account, and follow the setup flow to add your family details. It takes about 5 minutes.',
+    a: 'Download PAM from the App Store, create your account, and follow the setup flow to add your family details. It takes about 5 minutes.',
   },
   {
     cat: 'getting-started',
@@ -32,7 +32,7 @@ export const faqItems: FaqItem[] = [
   {
     cat: 'getting-started',
     q: 'Is PAM available on iPhone and Android?',
-    a: 'PAM is available on iOS (iPhone and iPad) and Android. Both versions are fully featured - download from the App Store or Google Play.',
+    a: 'PAM is available now on iOS (iPhone and iPad) from the App Store. The Android version is built and in final testing, and will be on Google Play soon.',
   },
 
   // ── Sharing & Family ─────────────────────────────────────────────────────────
@@ -93,12 +93,12 @@ export const faqItems: FaqItem[] = [
   {
     cat: 'pricing',
     q: 'Is there a free trial?',
-    a: "14 days of full access to everything - Smart Lists, the Daily Tracker, Memories, and Family & Kids Info. No credit card needed to start.",
+    a: "You do not need one to start. PAM has a free plan you can keep as long as you like, no credit card required. If you want the paid features, every plan comes with a 14-day free trial so you can try everything before you are charged.",
   },
   {
     cat: 'pricing',
     q: 'Is there a free version of PAM?',
-    a: "PAM offers a 14-day free trial so you can explore everything before committing. After that, a subscription is required to keep access to the full feature set.",
+    a: "Yes. The free plan covers one child profile, the Smart Checklist and reminders, daily tracking for feeds, sleep and nappies, the voice assistant, up to 20 memories, and Family Hub contacts with Kids Info Health. Paid plans add more children, extra parent and carer accounts, reports, growth charts, document storage and the full guide library.",
   },
   {
     cat: 'pricing',

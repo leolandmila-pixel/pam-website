@@ -31,18 +31,19 @@ export default function HomePage() {
         <div className="hero-overlay" />
         <div className="container">
           <div className="hero-copy hero-copy-center">
-            <h1 className="display-xl">
-              <span className="word">The</span>{' '}
-              <span className="word">mental</span>{' '}
-              <span className="word">load,</span>{' '}
-              <span className="word"><strong>managed.</strong></span>
+            <h1 className="hero-moody-h1">
+              <span className="hero-moody-line1">the mental load,</span>
+              <span className="hero-moody-line2">managed.</span>
             </h1>
-            <p className="hero-sub">
-              PAM is the assistant every parent deserves - built for the appointments, checklists, milestones and quiet moments that make up a family. So you have more space for what <span style={{whiteSpace:'nowrap'}}>matters most.</span>
+            <p className="hero-moody-p">
+              Appointments, immunisations, naps and the little firsts. PAM holds it all, so you don&apos;t have to.
             </p>
-            <div className="hero-signup" id="founding">
-              <a href="https://apps.apple.com/au/app/parental-admin-manager/id6780860987" target="_blank" rel="noreferrer" className="hero-signup-pill">
+            <div className="hero-moody-buttons">
+              <a href="https://apps.apple.com/au/app/parental-admin-manager/id6780860987" target="_blank" rel="noreferrer" className="hero-moody-btn hero-moody-btn--ivory">
                 Get PAM free
+              </a>
+              <a href="#hero-split" className="hero-moody-btn hero-moody-btn--buttermilk">
+                Take a peek inside
               </a>
             </div>
           </div>
@@ -63,7 +64,7 @@ export default function HomePage() {
               <span className="ticker-sep">✦</span>
               <span className="ticker-word">memories.</span>
               <span className="ticker-sep">✦</span>
-              <span className="ticker-word">loved by aussie parents</span>
+              <span className="ticker-word ticker-word--italic">loved by aussie parents</span>
               <span className="ticker-sep">✦</span>
               <span className="ticker-word">admin.</span>
               <span className="ticker-sep">✦</span>
@@ -71,7 +72,7 @@ export default function HomePage() {
               <span className="ticker-sep">✦</span>
               <span className="ticker-word">memories.</span>
               <span className="ticker-sep">✦</span>
-              <span className="ticker-word">loved by aussie parents</span>
+              <span className="ticker-word ticker-word--italic">loved by aussie parents</span>
               <span className="ticker-sep">✦</span>
             </span>
           ))}
@@ -111,14 +112,20 @@ export default function HomePage() {
               </a>
             </div>
             <div className="hero-phones">
-              <div className="hero-phone hero-phone--left">
-                <Image src="/phone-nap.jpg" alt="PAM Nap Predictions" width={158} height={342} style={{width:'100%',height:'auto'}} />
+              <div className="phone-shell phone-shell--left">
+                <div className="phone-screen">
+                  <Image src="/phone-nap.jpg" alt="PAM Nap Predictions" width={170} height={368} style={{width:'100%',height:'auto',display:'block'}} />
+                </div>
               </div>
-              <div className="hero-phone hero-phone--center">
-                <Image src="/phone-checklist.jpg" alt="PAM Smart Checklist" width={188} height={407} style={{width:'100%',height:'auto'}} priority />
+              <div className="phone-shell phone-shell--center">
+                <div className="phone-screen">
+                  <Image src="/phone-checklist.jpg" alt="PAM Smart Checklist" width={204} height={441} style={{width:'100%',height:'auto',display:'block'}} priority />
+                </div>
               </div>
-              <div className="hero-phone hero-phone--right">
-                <Image src="/phone-voice.jpg" alt="PAM Voice Command" width={158} height={342} style={{width:'100%',height:'auto'}} />
+              <div className="phone-shell phone-shell--right">
+                <div className="phone-screen">
+                  <Image src="/phone-voice.jpg" alt="PAM Voice Command" width={170} height={368} style={{width:'100%',height:'auto',display:'block'}} />
+                </div>
               </div>
             </div>
           </div>

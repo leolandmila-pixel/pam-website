@@ -129,74 +129,113 @@ export default function HomePage() {
 {/* ============== CHAOS QUIZ ============== */}
       <ChaosQuiz />
 
-      {/* ============== A DAY IN THE LIFE ============== */}
-      <section className="dayinlife">
-        <div className="container">
-          <div className="sec-head">
-            <span className="eyebrow">A day in the life with PAM</span>
-            <h2>Your day, a little <em>more manageable.</em></h2>
+      {/* ============== PAM PROMISE ============== */}
+      <section className="pam-promise">
+        <div className="pam-wrap pam-promise__inner">
+          <div className="pam-promise__text">
+            <div className="pam-cap pam-promise__label">The PAM promise</div>
+            <p className="pam-promise__line1">You carry <i>enough</i>.</p>
+            <p className="pam-promise__line2">Let PAM <i>carry</i> the rest.</p>
           </div>
-          <div className="flow-list">
-            <article className="flow-row">
-              <div className="flow-col">
-                <div className="flow-image flow-image--morning">
-                  <span className="flow-pill">Morning · Smart Checklist</span>
-                </div>
-              </div>
-              <div className="flow-content">
-                <h3>Morning</h3>
-                <h4>A clear start</h4>
-                <p>Wake to a day already laid out - what&apos;s due, what&apos;s done, who needs what. The remembering&apos;s handled, so you can simply be present.</p>
-              </div>
-            </article>
-            <article className="flow-row">
-              <div className="flow-col">
-                <div className="flow-image flow-image--midday">
-                  <span className="flow-pill">Midday · Tracker</span>
-                </div>
-              </div>
-              <div className="flow-content">
-                <h3>Midday</h3>
-                <h4>A shared pause</h4>
-                <p>While bub naps, a few taps keeps the day captured - a feed here, a sleep there. Your partner sees every entry, so you&apos;re never the only one keeping track.</p>
-              </div>
-            </article>
-            <article className="flow-row">
-              <div className="flow-col">
-                <div className="flow-image flow-image--afternoon">
-                  <span className="flow-pill">Afternoon · Calendar</span>
-                </div>
-              </div>
-              <div className="flow-content">
-                <h3>Afternoon</h3>
-                <h4>The week, in hand</h4>
-                <p>As the afternoon softens, look to what&apos;s coming - the next check-up, an appointment, a reminder you set weeks ago. Tomorrow arrives already handled.</p>
-              </div>
-            </article>
-            <article className="flow-row">
-              <div className="flow-col">
-                <div className="flow-image flow-image--evening">
-                  <span className="flow-pill">Evening · Memories</span>
-                </div>
-              </div>
-              <div className="flow-content">
-                <h3>Evening</h3>
-                <h4>A soft landing</h4>
-                <p>Wind down and let the day settle - a voice note, a photo tucked into the baby book, a glance at what tomorrow holds. Then rest, properly.</p>
-              </div>
-            </article>
-            <article className="flow-row">
-              <div className="flow-col">
-                <div className="flow-image flow-image--everyday">
-                  <span className="flow-pill">Every Day · Family Hub</span>
-                </div>
-              </div>
-              <div className="flow-content">
-                <h3>Every Day</h3>
-                <h4>Your story, gathering</h4>
-                <p>Through it all, PAM works quietly in the background - holding the details, easing the admin, gathering the moments. Bit by bit, your family&apos;s story takes shape.</p>
-              </div>
-            </article>
+          <ul className="pam-promise__list">
+            <li><span className="pam-wide">Tracker</span><span>feeds, sleep, nappies</span></li>
+            <li><span className="pam-wide">Family Hub</span><span>Medicare, allergies, GP</span></li>
+            <li><span className="pam-wide">Memories</span><span>a book that writes itself</span></li>
+            <li><span className="pam-wide">Guides</span><span>Australian, by state</span></li>
+          </ul>
+        </div>
+      </section>
+
+      {/* ============== YOUR DAY, LIGHTER ============== */}
+      <section id="day" className="pam-day">
+        <div className="pam-wrap">
+          <h2 className="pam-day__title">Your day, <i>lighter.</i></h2>
+        </div>
+        <div className="pam-day__grid">
+          <a href="#d-morning" className="pam-day__card">
+            <Image src="/daily-morning.jpg" alt="Mum lifting her baby up in the garden" fill style={{objectFit:'cover'}} />
+            <div className="pam-day__caption"><span className="pam-wide">07:00</span><em>A clear start</em></div>
+          </a>
+          <a href="#d-midday" className="pam-day__card">
+            <Image src="/daily-midday.jpg" alt="Mum cradling her baby in the sun" fill style={{objectFit:'cover',objectPosition:'62% center'}} />
+            <div className="pam-day__caption"><span className="pam-wide">11:00</span><em>A shared pause</em></div>
+          </a>
+          <a href="#d-afternoon" className="pam-day__card">
+            <Image src="/daily-afternoon.jpg" alt="Mum carrying her baby outside" fill style={{objectFit:'cover'}} />
+            <div className="pam-day__caption"><span className="pam-wide">15:00</span><em>The week, in hand</em></div>
+          </a>
+          <a href="#d-evening" className="pam-day__card">
+            <Image src="/daily-evening.jpg" alt="Mum and baby in a sunlit doorway" fill style={{objectFit:'cover'}} />
+            <div className="pam-day__caption"><span className="pam-wide">20:00</span><em>A soft landing</em></div>
+          </a>
+          <a href="#d-everyday" className="pam-day__card">
+            <Image src="/daily-everyday.jpg" alt="Mum lifting her baby by the washing line" fill style={{objectFit:'cover'}} />
+            <div className="pam-day__caption"><span className="pam-wide">All day</span><em>Your story, gathering</em></div>
+          </a>
+        </div>
+      </section>
+
+      {/* ============== YOUR DAY, IN DETAIL ============== */}
+      <section className="pam-wrap pam-detail">
+        <h2 className="pam-detail__title">Your day, in detail.</h2>
+
+        <div id="d-morning" className="pam-detail__row">
+          <div className="pam-detail__photo">
+            <Image src="/daily-morning.jpg" alt="Mum lifting her baby up in the garden" fill style={{objectFit:'cover'}} />
+            <span className="pam-wide">Morning</span>
+          </div>
+          <div className="pam-detail__panel pam-panel--wine">
+            <div className="pam-cap pam-detail__meta"><span>No. 01</span><span>Smart Checklist</span></div>
+            <div><h3>A <i>clear start</i></h3><p>Wake to a day already laid out &ndash; what&apos;s due, what&apos;s done, who needs what. The remembering&apos;s handled, so you can simply be present.</p></div>
+            <a href="#day" className="pam-cap pam-detail__back">↑ Back to your day</a>
+          </div>
+        </div>
+
+        <div id="d-midday" className="pam-detail__row pam-detail__row--flip">
+          <div className="pam-detail__photo">
+            <Image src="/daily-midday.jpg" alt="Mum cradling her baby in the sun" fill style={{objectFit:'cover',objectPosition:'62% center'}} />
+            <span className="pam-wide">Midday</span>
+          </div>
+          <div className="pam-detail__panel pam-panel--butter">
+            <div className="pam-cap pam-detail__meta"><span>No. 02</span><span>Tracker</span></div>
+            <div><h3>A <i>shared pause</i></h3><p>While bub naps, a few taps keep the day captured &ndash; a feed here, a sleep there. Your partner sees every entry, so you&apos;re never the only one keeping track.</p></div>
+            <a href="#day" className="pam-cap pam-detail__back">↑ Back to your day</a>
+          </div>
+        </div>
+
+        <div id="d-afternoon" className="pam-detail__row">
+          <div className="pam-detail__photo">
+            <Image src="/daily-afternoon.jpg" alt="Mum carrying her baby outside" fill style={{objectFit:'cover'}} />
+            <span className="pam-wide">Afternoon</span>
+          </div>
+          <div className="pam-detail__panel pam-panel--beige">
+            <div className="pam-cap pam-detail__meta"><span>No. 03</span><span>Calendar</span></div>
+            <div><h3>The <i>week, in hand</i></h3><p>As the afternoon softens, look to what&apos;s coming &ndash; the next check-up, an appointment, a reminder you set weeks ago. Tomorrow arrives already handled.</p></div>
+            <a href="#day" className="pam-cap pam-detail__back">↑ Back to your day</a>
+          </div>
+        </div>
+
+        <div id="d-evening" className="pam-detail__row pam-detail__row--flip">
+          <div className="pam-detail__photo">
+            <Image src="/daily-evening.jpg" alt="Mum and baby in a sunlit doorway" fill style={{objectFit:'cover'}} />
+            <span className="pam-wide">Evening</span>
+          </div>
+          <div className="pam-detail__panel pam-panel--deep">
+            <div className="pam-cap pam-detail__meta"><span>No. 04</span><span>Memories</span></div>
+            <div><h3>A <i>soft landing</i></h3><p>Wind down and let the day settle &ndash; a voice note, a photo tucked into the baby book, a glance at what tomorrow holds. Then rest, properly.</p></div>
+            <a href="#day" className="pam-cap pam-detail__back">↑ Back to your day</a>
+          </div>
+        </div>
+
+        <div id="d-everyday" className="pam-detail__row">
+          <div className="pam-detail__photo">
+            <Image src="/daily-everyday.jpg" alt="Mum lifting her baby by the washing line" fill style={{objectFit:'cover'}} />
+            <span className="pam-wide">Every day</span>
+          </div>
+          <div className="pam-detail__panel pam-panel--butter">
+            <div className="pam-cap pam-detail__meta"><span>No. 05</span><span>Family Hub</span></div>
+            <div><h3>Your <i>story, gathering</i></h3><p>Through it all, PAM works quietly in the background &ndash; holding the details, easing the admin, gathering the moments. Bit by bit, your family&apos;s story takes shape.</p></div>
+            <a href="#day" className="pam-cap pam-detail__back">↑ Back to your day</a>
           </div>
         </div>
       </section>

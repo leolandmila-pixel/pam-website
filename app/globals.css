@@ -1130,6 +1130,79 @@ footer{background:var(--wine);color:var(--cream);padding:80px 0 30px;margin-top:
   .scroll-down{bottom:18px;font-size:0.85rem}
 }
 
+/* ============== PAM PROMISE + YOUR DAY ============== */
+html{scroll-behavior:smooth}
+[id^="d-"],#day{scroll-margin-top:96px}
+
+.pam-wrap{max-width:1320px;margin:0 auto;padding:0 48px;box-sizing:border-box}
+.pam-cap{font-family:var(--sans);text-transform:uppercase;letter-spacing:0.14em}
+.pam-wide{font-family:var(--archivo);font-weight:600;text-transform:uppercase;letter-spacing:0.08em}
+
+/* Promise */
+.pam-promise{background:var(--wine);color:#f4f1ea;font-family:var(--archivo);font-weight:300}
+.pam-promise__inner{display:flex;gap:80px;align-items:center;padding-top:140px;padding-bottom:140px}
+.pam-promise__text{flex:1 1 0;min-width:0}
+.pam-promise__label{font-size:13px;letter-spacing:0.2em;color:#e7e0d2;margin-bottom:30px}
+.pam-promise__line1{font-family:var(--display);font-weight:400;font-size:clamp(32px,4vw,52px);line-height:1.05;margin:0 0 10px;color:#e7e0d2}
+.pam-promise__line2{font-family:var(--display);font-weight:400;font-size:clamp(44px,5.5vw,74px);line-height:0.92;margin:0;color:#f1e3b0}
+.pam-promise__line1 i,.pam-promise__line2 i{font-style:italic;color:#f1e3b0}
+.pam-promise__list{flex:0 0 380px;list-style:none;margin:0;padding:0;border-top:1px solid rgba(241,227,176,0.3)}
+.pam-promise__list li{display:flex;justify-content:space-between;align-items:baseline;padding:22px 0;border-bottom:1px solid rgba(241,227,176,0.3)}
+.pam-promise__list .pam-wide{font-size:16px}
+.pam-promise__list span:last-child{font-size:14px;color:#d9c3bb}
+
+/* Your day, lighter */
+.pam-day{background:#f4f1ea;padding:120px 0}
+.pam-day__title{margin:0 0 48px;text-align:center;font-family:var(--display);font-weight:400;font-size:clamp(52px,6.5vw,85px);line-height:0.9;color:var(--wine)}
+.pam-day__title i{font-style:italic}
+.pam-day__grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));width:100%}
+.pam-day__card{position:relative;display:block;aspect-ratio:3/4.8;overflow:hidden;color:#f4f1ea;text-decoration:none}
+.pam-day__card img{transition:transform .6s ease}
+.pam-day__card:hover img{transform:scale(1.04)}
+.pam-day__caption{position:absolute;left:0;right:0;bottom:0;padding:22px;background:linear-gradient(180deg,rgba(59,6,13,0),rgba(59,6,13,0.72));z-index:1}
+.pam-day__caption .pam-wide{display:block;font-size:14px;color:#f4f1ea}
+.pam-day__caption em{display:block;margin-top:4px;font-family:var(--display);font-style:italic;font-size:18px;color:#f1e3b0}
+
+/* Your day, in detail */
+.pam-detail{padding-bottom:120px;font-family:var(--archivo);font-weight:300}
+.pam-detail__title{margin:0 0 48px;text-align:center;font-family:var(--display);font-style:italic;font-weight:400;font-size:clamp(44px,6vw,80px);line-height:0.9;color:var(--wine)}
+.pam-detail__row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.pam-detail__row--flip .pam-detail__photo{order:2}
+.pam-detail__photo{position:relative;min-height:520px;overflow:hidden}
+.pam-detail__photo .pam-wide{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#f4f1ea;font-size:22px;z-index:1;text-shadow:0 2px 12px rgba(0,0,0,0.4)}
+.pam-detail__panel{padding:64px;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.pam-detail__meta{display:flex;justify-content:space-between;font-size:13px;letter-spacing:0.16em}
+.pam-detail__panel h3{margin:0 0 20px;font-family:var(--display);font-weight:400;font-size:clamp(38px,4.5vw,60px);line-height:1}
+.pam-detail__panel h3 i{font-style:italic}
+.pam-detail__panel p{margin:0;font-size:16px;line-height:1.8;max-width:480px}
+.pam-detail__back{font-size:13px;font-weight:600;letter-spacing:0.08em;text-decoration:none;opacity:0.7}
+.pam-detail__back:hover{opacity:1}
+
+.pam-panel--wine{background:var(--wine);color:#f4f1ea}
+.pam-panel--deep{background:#3b060d;color:#f4f1ea}
+.pam-panel--butter{background:#f1e3b0;color:var(--wine)}
+.pam-panel--beige{background:#e7e0d2;color:var(--wine)}
+.pam-panel--wine .pam-detail__meta,.pam-panel--deep .pam-detail__meta{color:#b8954a}
+.pam-panel--butter .pam-detail__meta,.pam-panel--beige .pam-detail__meta{color:#8a5a4a}
+.pam-panel--wine i,.pam-panel--deep i{color:#f1e3b0}
+.pam-panel--wine .pam-detail__back,.pam-panel--deep .pam-detail__back{color:#f1e3b0}
+.pam-panel--wine p,.pam-panel--deep p{color:#ead6cf}
+.pam-panel--butter p,.pam-panel--beige p{color:#3b060d}
+.pam-panel--butter .pam-detail__back,.pam-panel--beige .pam-detail__back{color:var(--wine)}
+
+@media(max-width:900px){
+  .pam-wrap{padding:0 18px}
+  .pam-promise__inner{flex-direction:column;align-items:stretch;gap:48px;padding-top:80px;padding-bottom:80px}
+  .pam-promise__list{flex-basis:auto}
+  .pam-day{padding:72px 0}
+  .pam-day__grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pam-day__card:last-child{grid-column:span 2;aspect-ratio:3/2.4}
+  .pam-detail__row{grid-template-columns:minmax(0,1fr)}
+  .pam-detail__row--flip .pam-detail__photo{order:0}
+  .pam-detail__photo{min-height:360px}
+  .pam-detail__panel{padding:40px 24px}
+}
+
 /* ============== RESPONSIVE ============== */
 @media (max-width:980px){
   .site-header{height:46px}

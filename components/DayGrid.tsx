@@ -19,7 +19,7 @@ const cards = [
     feature: 'Tracker',
     img: '/daily-midday.jpg',
     alt: 'Mum cradling her baby in the sun',
-    objPos: '62% center',
+    objPos: '50% 75%',
     body: "While bub naps, a few taps keep the day captured – a feed here, a sleep there. Your partner sees every entry, so you're never the only one keeping track.",
   },
   {

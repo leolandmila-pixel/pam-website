@@ -112,20 +112,14 @@ export default function HomePage() {
               </a>
             </div>
             <div className="hero-phones">
-              <div className="phone-shell phone-shell--left">
-                <div className="phone-screen">
-                  <Image src="/phone-nap.jpg" alt="PAM Nap Predictions" width={170} height={368} style={{width:'100%',height:'auto',display:'block'}} />
-                </div>
+              <div className="hero-phone-img hero-phone-img--left">
+                <Image src="/phone-health.png" alt="PAM Health" width={383} height={759} style={{width:'100%',height:'auto',display:'block'}} />
               </div>
-              <div className="phone-shell phone-shell--center">
-                <div className="phone-screen">
-                  <Image src="/phone-checklist.jpg" alt="PAM Smart Checklist" width={204} height={441} style={{width:'100%',height:'auto',display:'block'}} priority />
-                </div>
+              <div className="hero-phone-img hero-phone-img--center">
+                <Image src="/phone-checklist-new.png" alt="PAM Smart Checklist" width={383} height={759} style={{width:'100%',height:'auto',display:'block'}} priority />
               </div>
-              <div className="phone-shell phone-shell--right">
-                <div className="phone-screen">
-                  <Image src="/phone-voice.jpg" alt="PAM Voice Command" width={170} height={368} style={{width:'100%',height:'auto',display:'block'}} />
-                </div>
+              <div className="hero-phone-img hero-phone-img--right">
+                <Image src="/phone-growth.png" alt="PAM Growth Tracker" width={383} height={759} style={{width:'100%',height:'auto',display:'block'}} />
               </div>
             </div>
           </div>

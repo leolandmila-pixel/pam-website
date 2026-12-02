@@ -1080,38 +1080,19 @@ footer{background:var(--wine);color:var(--cream);padding:80px 0 30px;margin-top:
 .ticker-sep{color:var(--wine);opacity:0.35;font-size:0.75rem;padding:0 2px}
 @keyframes tickerScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
-/* ---- Phone shell mockup ---- */
-.hero-phones{position:relative;flex-shrink:0;width:530px;height:590px}
-/* Outer chrome shell — silver titanium gradient */
-.phone-shell{
-  position:absolute;
-  background:linear-gradient(160deg,#e4e4e6 0%,#b8b8bc 35%,#d2d2d6 55%,#a8a8ac 100%);
-  border-radius:48px;
-  padding:14px 10px 10px;
-  box-shadow:
-    inset 0 1px 0 rgba(255,255,255,0.45),
-    inset 0 -1px 0 rgba(0,0,0,0.18),
-    0 32px 72px rgba(0,0,0,0.3),
-    0 8px 22px rgba(0,0,0,0.16)
-}
-/* Dynamic Island */
-.phone-shell::before{
-  content:'';position:absolute;top:16px;left:50%;transform:translateX(-50%);
-  width:34%;height:11px;background:#1a1a1c;border-radius:12px;z-index:10
-}
-/* Inner screen */
-.phone-screen{border-radius:36px;overflow:hidden;position:relative;background:#000}
-
-.phone-shell--center{width:224px;z-index:3;left:50%;transform:translateX(-50%);top:0}
-.phone-shell--left{width:192px;z-index:2;left:0;top:28px}
-.phone-shell--right{width:192px;z-index:2;right:0;top:28px}
+/* ---- Phone mockups (frame baked into PNG) ---- */
+.hero-phones{position:relative;flex-shrink:0;width:530px;height:600px}
+.hero-phone-img{position:absolute}
+.hero-phone-img--center{width:230px;z-index:3;left:50%;transform:translateX(-50%);top:0}
+.hero-phone-img--left{width:196px;z-index:2;left:0;top:32px}
+.hero-phone-img--right{width:196px;z-index:2;right:0;top:32px}
 
 @media (max-width:980px){
   .hero-split{padding:120px 0 60px}
   .hero-split-inner{gap:40px}
-  .hero-phones{width:430px;height:475px}
-  .phone-shell--center{width:188px;top:0}
-  .phone-shell--left,.phone-shell--right{width:160px;top:22px}
+  .hero-phones{width:430px;height:490px}
+  .hero-phone-img--center{width:190px}
+  .hero-phone-img--left,.hero-phone-img--right{width:162px;top:26px}
   .hero-appstore-badge{display:inline-flex}
 }
 @media (max-width:780px){
@@ -1120,16 +1101,15 @@ footer{background:var(--wine);color:var(--cream);padding:80px 0 30px;margin-top:
   .hero-split-copy{max-width:100%}
   .hero-split-copy .eyebrow{justify-content:center}
   .hero-checklist li{text-align:left}
-  .hero-phones{width:340px;height:385px;align-self:center}
-  .phone-shell--center{width:150px;top:0;border-radius:38px;padding:11px 8px 8px}
-  .phone-shell--left,.phone-shell--right{width:128px;top:18px;border-radius:34px;padding:10px 7px 7px}
-  .phone-screen{border-radius:28px}
+  .hero-phones{width:340px;height:390px;align-self:center}
+  .hero-phone-img--center{width:152px}
+  .hero-phone-img--left,.hero-phone-img--right{width:130px;top:20px}
 }
 @media (max-width:480px){
   .hero-split-h1{font-size:2.4rem}
-  .hero-phones{width:292px;height:328px}
-  .phone-shell--center{width:130px;top:0}
-  .phone-shell--left,.phone-shell--right{width:110px;top:14px}
+  .hero-phones{width:292px;height:336px}
+  .hero-phone-img--center{width:132px}
+  .hero-phone-img--left,.hero-phone-img--right{width:112px;top:16px}
 }
 
 .showcase{padding:38px 0 30px}

@@ -1081,18 +1081,18 @@ footer{background:var(--wine);color:var(--cream);padding:80px 0 30px;margin-top:
 @keyframes tickerScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
 /* ---- Phone mockups (frame baked into PNG) ---- */
-.hero-phones{position:relative;flex-shrink:0;width:530px;height:600px}
+.hero-phones{position:relative;flex-shrink:0;width:640px;height:720px}
 .hero-phone-img{position:absolute}
-.hero-phone-img--center{width:230px;z-index:3;left:50%;transform:translateX(-50%);top:0}
-.hero-phone-img--left{width:196px;z-index:2;left:0;top:32px}
-.hero-phone-img--right{width:196px;z-index:2;right:0;top:32px}
+.hero-phone-img--center{width:290px;z-index:3;left:50%;transform:translateX(-50%);top:0}
+.hero-phone-img--left{width:248px;z-index:2;left:0;top:40px}
+.hero-phone-img--right{width:248px;z-index:2;right:0;top:40px}
 
 @media (max-width:980px){
   .hero-split{padding:120px 0 60px}
   .hero-split-inner{gap:40px}
-  .hero-phones{width:430px;height:490px}
-  .hero-phone-img--center{width:190px}
-  .hero-phone-img--left,.hero-phone-img--right{width:162px;top:26px}
+  .hero-phones{width:500px;height:580px}
+  .hero-phone-img--center{width:236px}
+  .hero-phone-img--left,.hero-phone-img--right{width:202px;top:32px}
   .hero-appstore-badge{display:inline-flex}
 }
 @media (max-width:780px){
@@ -1101,15 +1101,15 @@ footer{background:var(--wine);color:var(--cream);padding:80px 0 30px;margin-top:
   .hero-split-copy{max-width:100%}
   .hero-split-copy .eyebrow{justify-content:center}
   .hero-checklist li{text-align:left}
-  .hero-phones{width:340px;height:390px;align-self:center}
-  .hero-phone-img--center{width:152px}
-  .hero-phone-img--left,.hero-phone-img--right{width:130px;top:20px}
+  .hero-phones{width:380px;height:440px;align-self:center}
+  .hero-phone-img--center{width:178px}
+  .hero-phone-img--left,.hero-phone-img--right{width:152px;top:24px}
 }
 @media (max-width:480px){
   .hero-split-h1{font-size:2.4rem}
-  .hero-phones{width:292px;height:336px}
-  .hero-phone-img--center{width:132px}
-  .hero-phone-img--left,.hero-phone-img--right{width:112px;top:16px}
+  .hero-phones{width:310px;height:360px}
+  .hero-phone-img--center{width:148px}
+  .hero-phone-img--left,.hero-phone-img--right{width:126px;top:18px}
 }
 
 .showcase{padding:38px 0 30px}

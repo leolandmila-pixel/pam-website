@@ -1140,7 +1140,7 @@ html{scroll-behavior:smooth}
 
 /* Promise */
 .pam-promise{background:var(--wine);color:#f4f1ea;font-family:var(--archivo);font-weight:300}
-.pam-promise__inner{display:flex;gap:80px;align-items:center;padding-top:64px;padding-bottom:64px}
+.pam-promise__inner{display:flex;gap:80px;align-items:center;padding-top:36px;padding-bottom:36px}
 .pam-promise__text{flex:1 1 0;min-width:0}
 .pam-promise__label{font-size:13px;letter-spacing:0.2em;color:#e7e0d2;margin-bottom:30px}
 .pam-promise__line1{font-family:var(--display);font-weight:400;font-size:clamp(32px,4vw,52px);line-height:1.05;margin:0 0 10px;color:#e7e0d2}

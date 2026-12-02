@@ -1072,10 +1072,10 @@ footer{background:var(--wine);color:var(--cream);padding:80px 0 30px;margin-top:
 }
 
 /* Ticker band */
-.ticker-band{overflow:hidden;padding:16px 0;margin-top:36px}
+.ticker-band{overflow:hidden;padding:18px 0;margin-top:0}
 .ticker-track{display:flex;white-space:nowrap;animation:tickerScroll 28s linear infinite}
 .ticker-items{display:inline-flex;align-items:center}
-.ticker-word{font-family:var(--display);font-style:normal;font-size:1.2rem;color:var(--wine);padding:0 24px}
+.ticker-word{font-family:var(--display);font-style:normal;font-size:1.5rem;color:var(--wine);padding:0 28px}
 .ticker-word--italic{font-style:italic}
 .ticker-sep{color:var(--wine);opacity:0.35;font-size:0.75rem;padding:0 2px}
 @keyframes tickerScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
@@ -1098,12 +1098,6 @@ footer{background:var(--wine);color:var(--cream);padding:80px 0 30px;margin-top:
 .phone-shell::before{
   content:'';position:absolute;top:16px;left:50%;transform:translateX(-50%);
   width:34%;height:11px;background:#1a1a1c;border-radius:12px;z-index:10
-}
-/* Side button (right) */
-.phone-shell::after{
-  content:'';position:absolute;right:-3px;top:28%;
-  width:3px;height:52px;background:#a4a4a8;border-radius:0 2px 2px 0;
-  box-shadow:0 -38px 0 36px #a4a4a8
 }
 /* Inner screen */
 .phone-screen{border-radius:36px;overflow:hidden;position:relative;background:#000}

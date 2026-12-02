@@ -43,7 +43,7 @@ export default function HomePage() {
               <a href="https://apps.apple.com/au/app/parental-admin-manager/id6780860987" target="_blank" rel="noreferrer" className="hero-moody-btn hero-moody-btn--ivory">
                 Get PAM free
               </a>
-              <a href="#hero-split" className="hero-moody-btn hero-moody-btn--buttermilk">
+              <a href="/features" className="hero-moody-btn hero-moody-btn--buttermilk">
                 Take a peek inside
               </a>
             </div>

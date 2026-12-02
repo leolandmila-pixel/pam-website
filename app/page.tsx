@@ -16,39 +16,40 @@ export default function HomePage() {
   return (
     <main>
       {/* ============== HERO ============== */}
-      <section className="hero-moody">
-        <div className="hero-moody-box">
-          <Image
-            src="/hero-poster.jpg"
-            alt="PAM - Parental Admin Manager"
-            fill
-            priority
-            className="hero-moody-photo"
-          />
-          <div className="hero-moody-gradient" />
-          <div className="hero-moody-content">
-            <h1 className="hero-moody-h1">
-              <span className="hero-moody-line1">the mental load,</span>
-              <span className="hero-moody-line2">managed.</span>
+      <section className="hero hero-video">
+        <video
+          className="hero-bg"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+          poster="/hero-poster.jpg"
+        >
+          <source src="/hero.mp4" type="video/mp4" />
+        </video>
+        <div className="hero-overlay" />
+        <div className="container">
+          <div className="hero-copy hero-copy-center">
+            <h1 className="display-xl">
+              <span className="word">The</span>{' '}
+              <span className="word">mental</span>{' '}
+              <span className="word">load,</span>{' '}
+              <span className="word"><strong>managed.</strong></span>
             </h1>
-            <p className="hero-moody-p">
-              Appointments, immunisations, naps and the little firsts. PAM holds it all, so you don&apos;t have to.
+            <p className="hero-sub">
+              PAM is the assistant every parent deserves - built for the appointments, checklists, milestones and quiet moments that make up a family. So you have more space for what <span style={{whiteSpace:'nowrap'}}>matters most.</span>
             </p>
-            <div className="hero-moody-buttons">
-              <a
-                href="https://apps.apple.com/au/app/parental-admin-manager/id6780860987"
-                target="_blank"
-                rel="noreferrer"
-                className="hero-moody-btn hero-moody-btn--ivory"
-              >
+            <div className="hero-signup" id="founding">
+              <a href="https://apps.apple.com/au/app/parental-admin-manager/id6780860987" target="_blank" rel="noreferrer" className="hero-signup-pill">
                 Get PAM free
-              </a>
-              <a href="#hero-split" className="hero-moody-btn hero-moody-btn--buttermilk">
-                Take a peek inside
               </a>
             </div>
           </div>
         </div>
+        <a href="#hero-split" className="scroll-down" aria-label="Scroll to next section">
+          Scroll down
+        </a>
       </section>
 
       {/* ============== TICKER BAND ============== */}

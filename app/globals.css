@@ -1076,7 +1076,7 @@ footer{background:var(--wine);color:var(--cream);padding:80px 0 30px;margin-top:
 .ticker-track{display:flex;white-space:nowrap;animation:tickerScroll 28s linear infinite}
 .ticker-items{display:inline-flex;align-items:center}
 .ticker-word{font-family:var(--display);font-style:italic;font-size:1.5rem;color:var(--wine);padding:0 28px}
-.ticker-word--bold{font-style:normal;font-weight:700}
+.ticker-word--bold{font-family:var(--archivo);font-style:normal;font-weight:700}
 .ticker-sep{color:var(--wine);opacity:0.35;font-size:0.75rem;padding:0 2px}
 @keyframes tickerScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 

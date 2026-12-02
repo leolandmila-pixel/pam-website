@@ -38,7 +38,7 @@ export default function TrackerFeaturePage() {
             </div>
             <div className="feature-hero-phone">
               <video
-                src="/WhatsApp Video 2026-06-18 at 1.24.12 PM.mp4"
+                src="/Tracker video .mp4"
                 autoPlay
                 muted
                 loop

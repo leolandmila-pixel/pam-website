@@ -1152,8 +1152,8 @@ html{scroll-behavior:smooth}
 .pam-promise__list span:last-child{font-size:14px;color:#d9c3bb}
 
 /* Your day, lighter */
-.pam-day{background:#f4f1ea;padding:120px 0 0}
-.pam-day__title{margin:0 0 48px;text-align:center;font-family:var(--display);font-weight:400;font-size:clamp(52px,6.5vw,85px);line-height:0.9;color:var(--wine)}
+.pam-day{background:#f4f1ea;padding:0}
+.pam-day__title{margin:0;padding:72px 0;text-align:center;font-family:var(--display);font-weight:400;font-size:clamp(52px,6.5vw,85px);line-height:0.9;color:var(--wine)}
 .pam-day__title i{font-style:italic}
 .pam-day__grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));width:100%}
 .pam-day__card{position:relative;display:block;aspect-ratio:3/4.8;overflow:hidden;color:#f4f1ea;text-decoration:none;cursor:pointer;border:0;padding:0;background:none}

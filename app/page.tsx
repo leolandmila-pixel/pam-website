@@ -132,31 +132,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ============== LIFE WITH PAM ============== */}
-      <section className="lifewith">
-        <div className="container">
-          <div className="sec-head">
-            <span className="eyebrow">Life with PAM</span>
-            <h2>Designed around the <em>realities</em> of parenting.</h2>
-          </div>
-          <div className="life-grid">
-            <article className="life-card life-card--organise">
-              <div className="life-headline"><h3>Stay Organised</h3></div>
-              <p className="life-body">Never miss an appointment, self care or important date.</p>
-            </article>
-            <article className="life-card life-card--prepare">
-              <div className="life-headline"><h3>Stay Prepared</h3></div>
-              <p className="life-body">Keep essential family information at your fingertips.</p>
-            </article>
-            <article className="life-card life-card--connect">
-              <div className="life-headline"><h3>Stay Connected</h3></div>
-              <p className="life-body">Share updates, milestones, and memories with the people who matter.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      {/* ============== CHAOS QUIZ ============== */}
+{/* ============== CHAOS QUIZ ============== */}
       <ChaosQuiz />
 
       {/* ============== A DAY IN THE LIFE ============== */}

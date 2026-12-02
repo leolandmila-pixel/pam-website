@@ -1074,6 +1074,7 @@ footer{background:var(--wine);color:var(--cream);padding:80px 0 30px;margin-top:
 /* Ticker band */
 .ticker-band{overflow:hidden;padding:18px 0;margin-top:0}
 .ticker-track{display:flex;white-space:nowrap;animation:tickerScroll 28s linear infinite}
+@media(max-width:780px){.ticker-track{animation-duration:14s}}
 .ticker-items{display:inline-flex;align-items:center}
 .ticker-word{font-family:var(--display);font-style:italic;font-size:1.5rem;color:var(--wine);padding:0 28px}
 .ticker-word--bold{font-family:var(--archivo);font-style:normal;font-weight:600;font-size:0.7rem;letter-spacing:0.06em;text-transform:uppercase}
@@ -1096,7 +1097,7 @@ footer{background:var(--wine);color:var(--cream);padding:80px 0 30px;margin-top:
   .hero-appstore-badge{display:inline-flex}
 }
 @media (max-width:780px){
-  .hero-split{padding:100px 0 60px}
+  .hero-split{padding:56px 0 60px}
   .hero-split-inner{flex-direction:column;text-align:center}
   .hero-split-copy{max-width:100%}
   .hero-split-copy .eyebrow{justify-content:center}
@@ -1207,7 +1208,7 @@ html{scroll-behavior:smooth}
   .pam-wrap{padding:0 18px}
   .pam-promise__inner{flex-direction:column;align-items:stretch;gap:48px;padding-top:80px;padding-bottom:80px}
   .pam-promise__list{flex-basis:auto}
-  .pam-day{padding:72px 0}
+  .pam-day{padding:0}
   .pam-day__grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .pam-day__card:last-child{grid-column:span 2;aspect-ratio:3/2.4}
   .day-popup{padding:40px 28px 36px}

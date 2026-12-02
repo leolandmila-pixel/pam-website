@@ -139,9 +139,11 @@ export default function HomePage() {
             <p className="pam-promise__line2">Let PAM <i>carry</i> the rest.</p>
           </div>
           <ul className="pam-promise__list">
+            <li><span className="pam-wide">Smart Checklist</span><span>immunisations, reminders, delegate</span></li>
             <li><span className="pam-wide">Tracker</span><span>feeds, sleep, nappies, growth</span></li>
             <li><span className="pam-wide">Family Hub</span><span>Medicare, allergies, GP</span></li>
             <li><span className="pam-wide">Memories</span><span>a book that writes itself</span></li>
+            <li><span className="pam-wide">Voice Command</span><span>hold, talk, done</span></li>
             <li><span className="pam-wide">Guides</span><span>Australian, by state</span></li>
           </ul>
         </div>

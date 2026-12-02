@@ -1052,7 +1052,7 @@ footer{background:var(--wine);color:var(--cream);padding:80px 0 30px;margin-top:
 .hero-moody-photo{object-fit:cover;filter:sepia(0.18) saturate(0.85) contrast(1.06) brightness(0.86)}
 .hero-moody-gradient{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(92,10,20,0.04) 0%,rgba(92,10,20,0.82) 100%);pointer-events:none}
 .hero-moody-content{position:absolute;bottom:64px;left:0;right:0;text-align:center;padding:0 32px}
-.hero-moody-h1{margin:0 0 20px;line-height:0.9}
+.hero-moody-h1{margin:0 0 44px;line-height:0.9}
 .hero-moody-line1{display:block;font-family:var(--archivo);font-weight:700;font-size:clamp(44px,7.5vw,104px);letter-spacing:-0.045em;line-height:0.9;color:#f4f1ea}
 .hero-moody-line2{display:block;font-family:var(--bodoni);font-weight:400;font-style:italic;font-size:clamp(54px,9.5vw,128px);letter-spacing:-0.02em;line-height:0.9;color:#f1e3b0}
 .hero-moody-p{font-family:var(--archivo);font-weight:300;font-size:clamp(15px,1.1vw,18px);line-height:1.55;max-width:520px;margin:16px auto 28px;color:#efe5dc}

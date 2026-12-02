@@ -117,7 +117,7 @@ export default function HomePage() {
                 <Image src="/phone-health.png" alt="PAM Health" width={383} height={759} style={{width:'100%',height:'auto',display:'block'}} />
               </div>
               <div className="hero-phone-img hero-phone-img--center">
-                <Image src="/phone-checklist-new.png" alt="PAM Smart Checklist" width={383} height={759} style={{width:'100%',height:'auto',display:'block'}} priority />
+                <Image src="/WhatsApp Image 2026-12-03 at 08.37.32-portrait.png" alt="PAM Smart Checklist" width={383} height={759} style={{width:'100%',height:'auto',display:'block'}} priority />
               </div>
               <div className="hero-phone-img hero-phone-img--right">
                 <Image src="/phone-growth.png" alt="PAM Growth Tracker" width={383} height={759} style={{width:'100%',height:'auto',display:'block'}} />

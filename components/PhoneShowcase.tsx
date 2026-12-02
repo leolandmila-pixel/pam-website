@@ -17,25 +17,25 @@ const tabs: Tab[] = [
   {
     name: 'Smart Checklist',
     body: 'Everything from immunisations to MCH visits to registering the birth - pre-loaded and reminded as each task nears, and a nudge if one slips by.',
-    src: '/WhatsApp Image 2026-06-18 at 12.25.34 PM.jpeg',
+    src: '/WhatsApp Image 2026-12-03 at 08.37.32-portrait.png',
     alt: 'PAM Smart Checklist tab - calendar view with upcoming tasks',
   },
   {
     name: 'Tracker',
     body: 'From feeds to growth in one place - daily logs, percentile charts, clear reports, and nap predictions built around your baby.',
-    src: '/tracker-showcase.jpeg',
+    src: '/WhatsApp Image 2026-12-03 at 08.39.51-portrait.png',
     alt: 'PAM Tracker tab - daily tracking tiles and summary',
   },
   {
     name: 'Family Info',
     body: "Whatever you'd scramble for at 2am, already where it should be - the people, details and services, kept close and organised.",
-    src: '/WhatsApp Image 2026-06-18 at 12.25.34 PM (2).jpeg',
+    src: '/phone-health.png',
     alt: 'PAM Family Info tab - People, Records and Journey',
   },
   {
     name: 'Local Info',
     body: 'Trusted services and resources curated for your area - hospitals, MCH centres, GPs, childcare and support, already found.',
-    src: '/Local Info.v2.png',
+    src: '/WhatsApp Image 2026-12-03 at 08.42.25-portrait.png',
     alt: 'PAM Local Info tab - Find local services and support',
   },
   {

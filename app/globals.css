@@ -81,7 +81,7 @@ h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.1;letter-spaci
 }
 .eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--blush);box-shadow:0 0 0 4px rgba(175,104,107,0.22)}
 em,.em{font-style:italic;color:var(--wine)}
-h1 em,h2 em,h3 em,h4 em{color:inherit}
+h1 em,h2 em,h3 em,h4 em,h1 i,h2 i,h3 i,h4 i{color:inherit}
 
 /* ============== NAV ============== */
 .nav-wrapper{position:absolute;top:50px;left:0;right:0;z-index:99;padding:8px 0;background:transparent}
@@ -286,7 +286,7 @@ h1 em,h2 em,h3 em,h4 em{color:inherit}
 .pfeat-intro{text-align:center;padding:80px 24px 48px;max-width:900px;margin:0 auto}
 .pfeat-intro .eyebrow{margin-bottom:18px;justify-content:center}
 .pfeat-intro h2{font-family:var(--display);font-weight:400;font-size:clamp(2rem,4vw,2.8rem);line-height:1.2;color:var(--ink);margin-bottom:16px}
-.pfeat-intro h2 em{font-style:italic;color:var(--wine)}
+.pfeat-intro h2 em{font-style:italic}
 .pfeat-intro-lead{font-family:var(--sans);font-size:1rem;line-height:1.7;color:var(--ink-soft);max-width:480px;margin:0 auto}
 .pfeat-section{display:grid;grid-template-columns:1fr 1fr;min-height:560px;padding:0}
 .pfeat-visual{display:flex;align-items:center;justify-content:center;padding:64px 40px;position:relative;overflow:hidden}
@@ -298,7 +298,7 @@ h1 em,h2 em,h3 em,h4 em{color:inherit}
 .pfeat-section--flip .pfeat-visual{order:2}
 .pfeat-section--flip .pfeat-copy{order:1}
 .pfeat-copy h2{font-family:var(--display);font-weight:400;font-size:clamp(1.7rem,2.8vw,2.4rem);line-height:1.2;color:var(--ink);margin-bottom:12px}
-.pfeat-copy h2 em{font-style:italic;color:var(--wine)}
+.pfeat-copy h2 em{font-style:italic}
 .pfeat-copy .eyebrow{margin-bottom:14px}
 .pfeat-subhead{font-family:var(--sans);font-size:0.96rem;color:var(--ink-soft);line-height:1.65;margin-bottom:30px;font-weight:400;max-width:420px}
 .pfeat-list{list-style:none;display:flex;flex-direction:column;gap:14px}
@@ -1459,7 +1459,7 @@ html{scroll-behavior:smooth}
 .gift2-inner{max-width:820px;margin:0 auto;position:relative}
 .gift2-eyebrow{justify-content:center}
 .gift2-h1{font-family:var(--display);font-weight:400;font-size:clamp(2.4rem,6vw,4.8rem);color:#4A0010;line-height:1.04;text-wrap:balance;margin:0 auto 20px;max-width:14em}
-.gift2-h1 em{font-style:italic;color:var(--wine)}
+.gift2-h1 em{font-style:italic}
 .gift2-sub{font-size:1rem;color:#5A2535;line-height:1.72;max-width:38em;margin:0 auto 44px}
 /* stacked cards */
 .gift2-cards{position:relative;height:220px;margin-bottom:0;display:flex;align-items:center;justify-content:center}
@@ -1474,7 +1474,7 @@ html{scroll-behavior:smooth}
 .gift-checkout-head{text-align:center;margin-bottom:48px}
 .gift-checkout-eyebrow{font-family:var(--label);font-size:0.65rem;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:var(--wine);display:block;margin-bottom:12px}
 .gift-checkout-h2{font-family:var(--display);font-weight:400;font-size:clamp(2rem,4vw,3.4rem);color:var(--ink);line-height:1.1}
-.gift-checkout-h2 em{font-style:italic;color:var(--wine)}
+.gift-checkout-h2 em{font-style:italic}
 .gift-checkout-cols{display:grid;grid-template-columns:1fr 380px;gap:28px;align-items:start}
 .gift-checkout-left{background:#fff;border-radius:24px;padding:40px;box-shadow:0 2px 24px rgba(0,0,0,0.06);border:1px solid rgba(0,0,0,0.04)}
 .gift-step-block{margin-bottom:32px}

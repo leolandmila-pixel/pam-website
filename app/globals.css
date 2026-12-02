@@ -1148,9 +1148,9 @@ html{scroll-behavior:smooth}
 .pam-promise__line2{font-family:var(--display);font-weight:400;font-size:clamp(44px,5.5vw,74px);line-height:0.92;margin:0;color:#f1e3b0}
 .pam-promise__line1 i,.pam-promise__line2 i{font-style:italic;color:#f1e3b0}
 .pam-promise__list{flex:0 0 380px;list-style:none;margin:0;padding:0;border-top:1px solid rgba(241,227,176,0.3)}
-.pam-promise__list li{display:flex;justify-content:space-between;align-items:baseline;padding:22px 0;border-bottom:1px solid rgba(241,227,176,0.3)}
-.pam-promise__list .pam-wide{font-size:16px;flex:0 0 170px}
-.pam-promise__list span:last-child{font-size:14px;color:#d9c3bb}
+.pam-promise__list li{display:grid;grid-template-columns:1fr 1fr;align-items:baseline;padding:22px 0;border-bottom:1px solid rgba(241,227,176,0.3)}
+.pam-promise__list .pam-wide{font-size:14px}
+.pam-promise__list span:last-child{font-size:14px;color:#d9c3bb;text-align:right}
 
 /* Your day, lighter */
 .pam-day{background:#f4f1ea;padding:0}

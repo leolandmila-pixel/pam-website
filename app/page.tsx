@@ -52,6 +52,32 @@ export default function HomePage() {
         </a>
       </section>
 
+      {/* ============== TICKER BAND ============== */}
+      <div className="ticker-band" aria-hidden="true">
+        <div className="ticker-track">
+          {[0, 1].map((i) => (
+            <span key={i} className="ticker-items">
+              <span className="ticker-word">admin.</span>
+              <span className="ticker-sep">✦</span>
+              <span className="ticker-word">milestones.</span>
+              <span className="ticker-sep">✦</span>
+              <span className="ticker-word">memories.</span>
+              <span className="ticker-sep">✦</span>
+              <span className="ticker-word">loved by aussie parents</span>
+              <span className="ticker-sep">✦</span>
+              <span className="ticker-word">admin.</span>
+              <span className="ticker-sep">✦</span>
+              <span className="ticker-word">milestones.</span>
+              <span className="ticker-sep">✦</span>
+              <span className="ticker-word">memories.</span>
+              <span className="ticker-sep">✦</span>
+              <span className="ticker-word">loved by aussie parents</span>
+              <span className="ticker-sep">✦</span>
+            </span>
+          ))}
+        </div>
+      </div>
+
       {/* ============== HERO SPLIT ============== */}
       <section className="hero-split" id="hero-split">
         <div className="container">

@@ -64,7 +64,7 @@ export default function HomePage() {
               <span className="ticker-sep">✦</span>
               <span className="ticker-word">memories.</span>
               <span className="ticker-sep">✦</span>
-              <span className="ticker-word ticker-word--italic">loved by aussie parents</span>
+              <span className="ticker-word ticker-word--bold">loved by aussie parents</span>
               <span className="ticker-sep">✦</span>
               <span className="ticker-word">admin.</span>
               <span className="ticker-sep">✦</span>
@@ -72,7 +72,7 @@ export default function HomePage() {
               <span className="ticker-sep">✦</span>
               <span className="ticker-word">memories.</span>
               <span className="ticker-sep">✦</span>
-              <span className="ticker-word ticker-word--italic">loved by aussie parents</span>
+              <span className="ticker-word ticker-word--bold">loved by aussie parents</span>
               <span className="ticker-sep">✦</span>
             </span>
           ))}

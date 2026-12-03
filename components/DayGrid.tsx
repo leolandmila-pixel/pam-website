@@ -5,8 +5,11 @@ import Image from 'next/image'
 const cards = [
   {
     id: 'morning',
+    index: '01',
     time: '07:00',
-    label: 'A clear start',
+    timeLabel: 'MORNING',
+    labelUpright: 'A',
+    labelItalic: 'clear start',
     feature: 'Smart Checklist',
     img: '/daily-morning.jpg',
     alt: 'Mum lifting her baby up in the garden',
@@ -14,8 +17,11 @@ const cards = [
   },
   {
     id: 'midday',
+    index: '02',
     time: '11:00',
-    label: 'A shared pause',
+    timeLabel: 'MIDDAY',
+    labelUpright: 'A',
+    labelItalic: 'shared pause',
     feature: 'Tracker',
     img: '/daily-midday.jpg',
     alt: 'Mum cradling her baby in the sun',
@@ -24,8 +30,11 @@ const cards = [
   },
   {
     id: 'afternoon',
+    index: '03',
     time: '15:00',
-    label: 'The week, in hand',
+    timeLabel: 'AFTERNOON',
+    labelUpright: 'The week,',
+    labelItalic: 'in hand',
     feature: 'Calendar',
     img: '/daily-afternoon.jpg',
     alt: 'Mum carrying her baby outside',
@@ -33,8 +42,11 @@ const cards = [
   },
   {
     id: 'evening',
+    index: '04',
     time: '20:00',
-    label: 'A soft landing',
+    timeLabel: 'EVENING',
+    labelUpright: 'A',
+    labelItalic: 'soft landing',
     feature: 'Memories',
     img: '/daily-evening.jpg',
     alt: 'Mum and baby in a sunlit doorway',
@@ -42,8 +54,11 @@ const cards = [
   },
   {
     id: 'everyday',
+    index: '05',
     time: 'All day',
-    label: 'Your story, gathering',
+    timeLabel: 'ALL DAY',
+    labelUpright: 'Your story,',
+    labelItalic: 'gathering',
     feature: 'Family Hub',
     img: '/daily-everyday.jpg',
     alt: 'Mum lifting her baby by the washing line',
@@ -72,13 +87,14 @@ export default function DayGrid() {
       {card && (
         <div className="day-popup-overlay" onClick={() => setActive(null)} role="dialog" aria-modal="true">
           <div className="day-popup" onClick={e => e.stopPropagation()}>
-            <button className="day-popup__close" onClick={() => setActive(null)} aria-label="Close">✕</button>
             <div className="day-popup__meta">
-              <span className="pam-wide">{card.time}</span>
-              <span className="day-popup__feature">{card.feature}</span>
+              <span>{card.index} · {card.timeLabel} · {card.feature.toUpperCase()}</span>
             </div>
-            <h3 className="day-popup__title"><i>{card.label}</i></h3>
+            <h3 className="day-popup__title">
+              {card.labelUpright} <i>{card.labelItalic}</i>
+            </h3>
             <p className="day-popup__body">{card.body}</p>
+            <button className="day-popup__back" onClick={() => setActive(null)}>↑ back to your day</button>
           </div>
         </div>
       )}

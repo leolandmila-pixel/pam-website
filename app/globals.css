@@ -1192,17 +1192,15 @@ html{scroll-behavior:smooth}
 .pam-panel--butter .pam-detail__back,.pam-panel--beige .pam-detail__back{color:var(--wine)}
 
 /* Day popup */
-.day-popup-overlay{position:fixed;inset:0;background:rgba(30,4,8,0.55);backdrop-filter:blur(4px);z-index:200;display:flex;align-items:center;justify-content:center;padding:24px}
-.day-popup{position:relative;background:var(--wine);color:#f4f1ea;border-radius:20px;padding:52px 48px 44px;max-width:480px;width:100%;font-family:var(--archivo);font-weight:300;animation:popIn .22s ease}
+.day-popup-overlay{position:fixed;inset:0;background:rgba(30,4,8,0.35);backdrop-filter:blur(6px);z-index:200;display:flex;align-items:center;justify-content:center;padding:24px}
+.day-popup{position:relative;background:#f4f1ea;color:var(--ink);border-radius:20px;padding:48px 48px 40px;max-width:520px;width:100%;font-family:var(--archivo);font-weight:300;animation:popIn .22s ease}
 @keyframes popIn{from{opacity:0;transform:scale(0.94)}to{opacity:1;transform:scale(1)}}
-.day-popup__close{position:absolute;top:18px;right:20px;background:none;border:0;color:rgba(244,241,234,0.5);font-size:1.1rem;cursor:pointer;line-height:1;padding:4px 8px}
-.day-popup__close:hover{color:#f4f1ea}
-.day-popup__meta{display:flex;justify-content:space-between;margin-bottom:28px}
-.day-popup__meta .pam-wide{font-size:13px;color:#f1e3b0}
-.day-popup__feature{font-family:var(--sans);font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:rgba(244,241,234,0.5)}
-.day-popup__title{margin:0 0 20px;font-family:var(--display);font-weight:400;font-size:clamp(36px,5vw,52px);line-height:1;color:#f1e3b0}
-.day-popup__title i{font-style:italic}
-.day-popup__body{margin:0;font-size:16px;line-height:1.75;color:#ead6cf}
+.day-popup__meta{margin-bottom:32px;font-family:var(--archivo);font-size:12px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink)}
+.day-popup__title{margin:0 0 24px;font-family:var(--display);font-weight:400;font-size:clamp(38px,5vw,56px);line-height:1;color:var(--wine)}
+.day-popup__title i{font-style:italic;color:var(--wine)}
+.day-popup__body{margin:0 0 32px;font-size:16px;line-height:1.8;color:var(--ink)}
+.day-popup__back{background:none;border:0;padding:0;font-family:var(--archivo);font-size:13px;font-weight:500;color:var(--wine);cursor:pointer;letter-spacing:0.03em}
+.day-popup__back:hover{opacity:0.75}
 
 @media(max-width:900px){
   .pam-wrap{padding:0 18px}

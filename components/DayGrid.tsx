@@ -74,11 +74,11 @@ export default function DayGrid() {
     <>
       <div className="pam-day__grid">
         {cards.map(c => (
-          <button key={c.id} className="pam-day__card" onClick={() => setActive(c.id)} aria-label={`${c.time} – ${c.label}`}>
+          <button key={c.id} className="pam-day__card" onClick={() => setActive(c.id)} aria-label={`${c.time} – ${c.labelUpright} ${c.labelItalic}`}>
             <Image src={c.img} alt={c.alt} fill style={{ objectFit: 'cover', objectPosition: c.objPos ?? 'center' }} />
             <div className="pam-day__caption">
               <span className="pam-wide">{c.time}</span>
-              <em>{c.label}</em>
+              <em>{c.labelItalic}</em>
             </div>
           </button>
         ))}

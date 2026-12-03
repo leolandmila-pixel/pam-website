@@ -3,6 +3,7 @@ import Image from 'next/image'
 import { homepageMetadata } from './metadata'
 import ChaosQuiz from '@/components/ChaosQuiz'
 import DayGrid from '@/components/DayGrid'
+import ReviewTicker from '@/components/ReviewTicker'
 
 export const metadata: Metadata = homepageMetadata
 
@@ -157,6 +158,8 @@ export default function HomePage() {
         <DayGrid />
       </section>
 
+      {/* ============== REVIEW TICKER ============== */}
+      <ReviewTicker />
 
     </main>
   )

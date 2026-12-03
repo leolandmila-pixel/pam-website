@@ -8,7 +8,7 @@ export default function PricingFeatures() {
         <div className="pfeat-visual pfeat-visual--warm" aria-hidden="true">
           <div className="pfeat-phone">
             <Image
-              src="/WhatsApp Image 2026-06-18 at 12.25.34 PM.jpeg"
+              src="/WhatsApp Image 2026-12-03 at 08.37.32-portrait.png"
               alt=""
               width={222}
               height={480}
@@ -39,7 +39,7 @@ export default function PricingFeatures() {
         <div className="pfeat-visual pfeat-visual--rose" aria-hidden="true">
           <div className="pfeat-phone">
             <Image
-              src="/Simulator Screenshot - iPhone 17 Pro FRESH - 2026-06-23 at 14.33.37.png"
+              src="/WhatsApp Image 2026-12-03 at 08.39.51-portrait.png"
               alt=""
               width={222}
               height={480}
@@ -70,7 +70,7 @@ export default function PricingFeatures() {
         <div className="pfeat-visual pfeat-visual--sage" aria-hidden="true">
           <div className="pfeat-phone">
             <Image
-              src="/WhatsApp Image 2026-06-18 at 12.25.34 PM (2).jpeg"
+              src="/phone-health.png"
               alt=""
               width={222}
               height={480}
@@ -101,7 +101,7 @@ export default function PricingFeatures() {
         <div className="pfeat-visual pfeat-visual--sage" aria-hidden="true">
           <div className="pfeat-phone">
             <Image
-              src="/Local Info.v2.png"
+              src="/WhatsApp Image 2026-12-03 at 08.42.25-portrait.png"
               alt=""
               width={222}
               height={480}

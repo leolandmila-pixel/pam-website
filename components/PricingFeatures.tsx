@@ -8,7 +8,7 @@ export default function PricingFeatures() {
         <div className="pfeat-visual pfeat-visual--warm" aria-hidden="true">
           <div className="pfeat-phone">
             <Image
-              src="/WhatsApp Image 2026-12-03 at 08.37.32-portrait.png"
+              src="/phone-checklist-clean.png"
               alt=""
               width={222}
               height={480}

@@ -528,7 +528,7 @@ section{padding:96px 0}
 .about-art .mark{font-family:var(--display);font-size:7rem;color:rgba(255,255,255,0.92);font-weight:600;letter-spacing:0.04em}
 .about-art .mark small{display:block;font-family:var(--sans);font-size:0.85rem;letter-spacing:0.3em;text-transform:uppercase;text-align:center;margin-top:8px;font-weight:600;color:rgba(255,255,255,0.8)}
 
-.values-section{background:var(--cream);padding-top:60px;padding-bottom:70px}
+.values-section{background:var(--cream);padding-top:40px;padding-bottom:50px}
 .values-section .sec-head .eyebrow{color:var(--blush)}
 .values-section .sec-head h2{color:var(--ink)}
 .values-section .sec-head h2 .em{color:#f9efbd;font-style:italic;text-shadow:2px 2px 0 #6d0014}

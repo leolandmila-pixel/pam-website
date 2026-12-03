@@ -26,7 +26,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="hero" style={{ paddingTop: 40 }}>
+      <section className="hero" style={{ paddingTop: 40, paddingBottom: 40 }}>
         <div className="container">
           <div className="about-grid">
             <div className="about-story">

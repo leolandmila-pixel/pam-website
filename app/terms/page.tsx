@@ -15,7 +15,7 @@ export default function TermsPage() {
           <h1 style={{ fontFamily: 'var(--display)', fontWeight: 400, fontSize: 'clamp(2.4rem,5vw,3.6rem)', lineHeight: 1.1, margin: '18px 0 10px' }}>
             Terms &amp; Conditions
           </h1>
-          <p style={{ color: 'var(--ink-soft)', fontSize: '0.9rem', marginBottom: 0 }}>Last updated: July 2026</p>
+          <p style={{ color: 'var(--ink-soft)', fontSize: '0.9rem', marginBottom: 0 }}>Last updated: December 2026</p>
         </div>
       </section>
 
@@ -116,14 +116,8 @@ export default function TermsPage() {
           </div>
 
           <div className="privacy-section">
-            <h2>9. Location Features</h2>
-            <p>Certain features of PAM allow you to enable location monitoring for linked devices. By enabling these features, you confirm that:</p>
-            <ul className="terms-check-list">
-              <li>You have the legal right to monitor the device in question</li>
-              <li>Where required, appropriate consent has been obtained from the device user</li>
-              <li>You will use location data only for lawful family management purposes</li>
-            </ul>
-            <p style={{ marginTop: '1rem' }}>PAM accepts no liability for how location data is interpreted or acted upon by the account holder.</p>
+            <h2>9. Location</h2>
+            <p>PAM does not collect location data from you, your children or your devices, and does not offer location tracking or location sharing features.</p>
           </div>
 
           <div className="privacy-section">

@@ -1586,9 +1586,8 @@ html{scroll-behavior:smooth}
 /* ============ REVIEW TICKER ============ */
 .rv{background:var(--buttermilk,#f1e3b0);overflow:hidden;font-family:var(--font-montserrat,'Montserrat'),sans-serif;color:var(--wine)}
 .rv__head{max-width:1280px;margin:0 auto;padding:52px 40px 0;box-sizing:border-box;text-align:center}
-.rv__title{margin:0 0 14px;line-height:1;font-weight:400}
-.rv__title em{font-family:var(--display);font-style:italic;font-size:clamp(36px,5vw,60px);color:var(--wine)}
-.rv__title strong{font-weight:800;font-size:clamp(32px,4.5vw,52px);letter-spacing:-0.04em;color:var(--wine)}
+.rv__title{margin:0 0 14px;line-height:1.1;font-weight:400;font-size:clamp(36px,5vw,60px);color:var(--wine)}
+.rv__title em{font-family:var(--display);font-style:italic;}
 .rv__rating{margin:0 0 44px;font-size:15px;font-weight:700;color:var(--wine)}
 .rv__stars{letter-spacing:3px;margin-right:6px}
 .rv__viewport{padding-bottom:52px}

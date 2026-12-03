@@ -38,7 +38,7 @@ export default function ReviewTicker() {
     <section className="rv" aria-labelledby="rv-title">
       <div className="rv__head">
         <h2 id="rv-title" className="rv__title">
-          <em>real mums,</em> real stories.
+          <em>real parents,</em> real stories.
         </h2>
         <p className="rv__rating">
           <span className="rv__stars" aria-hidden="true">★★★★★</span> 5.0 on the App Store

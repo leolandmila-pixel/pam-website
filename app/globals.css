@@ -293,7 +293,7 @@ h1 em,h2 em,h3 em,h4 em,h1 i,h2 i,h3 i,h4 i,h1 .em,h2 .em,h3 .em,h4 .em{color:in
 .pfeat-visual--warm,
 .pfeat-visual--rose,
 .pfeat-visual--sage,
-.pfeat-visual--blush{background:transparent}
+.pfeat-visual--blush{background:linear-gradient(135deg,#EFE3D3 0%,#D9C2B0 100%)}
 .pfeat-copy{padding:72px 60px;display:flex;flex-direction:column;justify-content:center;background:var(--cream)}
 .pfeat-section--flip .pfeat-visual{order:2}
 .pfeat-section--flip .pfeat-copy{order:1}

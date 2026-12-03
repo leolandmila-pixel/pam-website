@@ -1585,13 +1585,13 @@ html{scroll-behavior:smooth}
 
 /* ============ REVIEW TICKER ============ */
 .rv{background:var(--buttermilk,#f1e3b0);overflow:hidden;font-family:var(--font-montserrat,'Montserrat'),sans-serif;color:var(--wine)}
-.rv__head{max-width:1280px;margin:0 auto;padding:100px 40px 0;box-sizing:border-box;text-align:center}
+.rv__head{max-width:1280px;margin:0 auto;padding:52px 40px 0;box-sizing:border-box;text-align:center}
 .rv__title{margin:0 0 14px;line-height:1;font-weight:400}
 .rv__title em{font-family:var(--display);font-style:italic;font-size:clamp(36px,5vw,60px);color:var(--wine)}
 .rv__title strong{font-weight:800;font-size:clamp(32px,4.5vw,52px);letter-spacing:-0.04em;color:var(--wine)}
 .rv__rating{margin:0 0 44px;font-size:15px;font-weight:700;color:var(--wine)}
 .rv__stars{letter-spacing:3px;margin-right:6px}
-.rv__viewport{padding-bottom:100px}
+.rv__viewport{padding-bottom:52px}
 .rv__track{display:flex;gap:14px;width:max-content;align-items:stretch;padding-right:14px;animation:rv-scroll 90s linear infinite}
 .rv__viewport:hover .rv__track{animation-play-state:paused}
 @keyframes rv-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
@@ -1608,7 +1608,7 @@ html{scroll-behavior:smooth}
 .rv-card--wine .rv-card__name,.rv-card--wine .rv-card__stars{color:var(--buttermilk,#f1e3b0)}
 .rv-card--wine .rv-card__title,.rv-card--wine .rv-card__body{color:var(--ivory,#f4f1ea)}
 @media(max-width:900px){
-  .rv__head{padding:72px 18px 0}
+  .rv__head{padding:40px 18px 0}
   .rv-card{flex-basis:300px}
-  .rv__viewport{padding-bottom:72px}
+  .rv__viewport{padding-bottom:40px}
 }

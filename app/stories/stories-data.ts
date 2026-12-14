@@ -4093,6 +4093,571 @@ export const stories: Story[] = [
       },
     },
   },
+  {
+    slug: 'kids-info-section-pam-what-it-does',
+    cover: 'c-family',
+    label: 'App features',
+    tag: 'Family Hub',
+    title: "What PAM's Kids Info section actually does (and why it matters at every appointment)",
+    body: "Your baby's Medicare number, allergies, blood type, GP details - PAM holds it all so you're never scrambling when a doctor asks.",
+    readMinutes: 5,
+    published: true,
+    heroImage: '/phone-health.png',
+    heroImagePosition: 'center top',
+    content: {
+      hook: [
+        "It happens every single time. You're at the GP, the maternal health nurse, the emergency department at midnight - and someone asks you a question you should know the answer to but can't quite locate in your sleep-deprived brain. Medicare number. Allergies. Blood type. The name of the specialist you saw six weeks ago.",
+        "PAM's Kids Info section exists for exactly this moment. Here's what it holds and why it's worth five minutes of setup.",
+      ],
+      sections: [
+        {
+          heading: 'Health details in one place',
+          subheading: 'The things every clinician will ask',
+          bullets: [
+            "Medicare card number and expiry - searchable in seconds instead of rifled out of your wallet",
+            "Allergies and intolerances - noted with severity and date first observed, so you're never guessing",
+            "Blood type - rarely needed, but urgent when it is",
+            "Current and past medications - with dosage and prescribing doctor",
+            "Known health conditions and diagnoses - especially useful if you see multiple specialists",
+          ],
+        },
+        {
+          heading: 'Your care team',
+          subheading: 'All the contacts, already there',
+          bullets: [
+            "GP, paediatrician, MCH nurse - names and numbers, not scattered across old texts",
+            "Specialist contacts for anyone your child sees regularly (physio, speech, allergist)",
+            "Hospital and birth centre details for the early months when you might need them urgently",
+            "Your own postnatal care contacts - because mum's health is in here too",
+          ],
+        },
+        {
+          heading: 'Why it changes appointments',
+          paragraphs: [
+            "When you have this information organised, appointments run differently. You stop apologising. You stop saying 'I think it was around four months' or 'I'd have to check my phone'. You just know. And when you don't, you tap twice and you do.",
+            "It also means anyone can take your child to an appointment - your partner, a grandparent, a carer - and they'll have everything they need without having to call you mid-consult.",
+          ],
+        },
+        {
+          heading: 'Setting it up',
+          subheading: 'Worth doing before you need it',
+          bullets: [
+            "Add health details during a quiet moment - nap time works",
+            "Photograph your Medicare card and store the number directly in the app",
+            "Add your GP and MCH nurse contacts when you first meet them",
+            "Update allergies as your child is introduced to new foods",
+            "Review before each 12-monthly check - it takes two minutes",
+          ],
+        },
+      ],
+      closing: {
+        heading: 'The five-minute setup that saves you every time',
+        paragraphs: [
+          "The Kids Info section isn't the most exciting feature in PAM. But it might be the one that saves you the most stress. Set it up once, keep it updated, and you'll stop arriving at appointments feeling unprepared.",
+          "It's already there, waiting to be filled in. Your future self will be grateful you did it now.",
+        ],
+      },
+    },
+    relatedTool: { label: 'Open Family Hub', description: 'All your family health details, organised and ready.', href: '/features' },
+  },
+  {
+    slug: 'smart-checklist-how-it-helps-new-parents',
+    cover: 'c-checklist',
+    label: 'App features',
+    tag: 'Smart Checklist',
+    title: 'The Smart Checklist: why having it all pre-populated is the kindest thing for a new parent',
+    body: "Immunisation schedules, MCH appointments, postnatal check reminders - PAM puts them all in before you even open the app. Here's why that matters.",
+    readMinutes: 6,
+    published: true,
+    heroImage: '/checklist-feature.png',
+    heroImagePosition: 'center top',
+    content: {
+      hook: [
+        "In the first weeks after having a baby, there are roughly forty things you're supposed to remember to do. Register the birth. Book the six-week check. Schedule the two-month immunisations. Arrange a maternal health nurse appointment. Figure out your Medicare claim.",
+        "Nobody gives you a list. You're just supposed to know. PAM gives you the list.",
+      ],
+      sections: [
+        {
+          heading: 'What comes pre-populated',
+          subheading: "It's already there before you add a single thing",
+          bullets: [
+            "The full Australian childhood immunisation schedule - with reminders before each one is due",
+            "MCH appointments at the standard intervals (first week, two weeks, four weeks, two months, four months and beyond)",
+            "Mum's health reminders - six-week postnatal check, dentist, pelvic floor assessment",
+            "Newborn screening and hearing test prompts",
+            "Development milestones and suggested check-in points",
+          ],
+        },
+        {
+          heading: 'Why pre-populated matters',
+          paragraphs: [
+            "Starting from scratch with a to-do list when you're running on three hours' sleep is a form of cruelty. The cognitive load of remembering what needs remembering is itself exhausting - before you've done any of it.",
+            "PAM's Smart Checklist removes the step where you have to know what you don't know. The tasks are there. The dates are worked out from your child's date of birth. You don't have to research. You don't have to set it all up. You just have to tick things off.",
+          ],
+        },
+        {
+          heading: 'Adding your own',
+          subheading: 'Your list, alongside ours',
+          bullets: [
+            "Add any task with a due date and category - it sits alongside the pre-populated ones",
+            "Set custom reminders so the app nudges you at the right time",
+            "Recurring tasks (weekly, monthly) can be set up once",
+            "Notes can be added to any task - useful for things like 'book with Dr Mitchell, not the other one'",
+          ],
+        },
+        {
+          heading: 'Delegating tasks',
+          subheading: 'The mental load is a two-person problem',
+          bullets: [
+            "Any task can be assigned to your partner or a carer",
+            "They get a notification. The task moves to their list.",
+            "You can see at a glance what's been done and what's outstanding",
+            "No conversation needed. No 'can you please remember to...' No follow-up.",
+          ],
+        },
+      ],
+      closing: {
+        heading: 'Ticking things off is underrated',
+        paragraphs: [
+          "There's something genuinely powerful about seeing how much you've done. PAM's Smart Checklist isn't just about not missing things - it's about showing you, visually and concretely, that you are on top of it. Because you are.",
+          "Even when it doesn't feel like it.",
+        ],
+      },
+    },
+    relatedTool: { label: 'See the Smart Checklist', description: 'Pre-populated tasks for the first years of parenthood.', href: '/features' },
+  },
+  {
+    slug: 'using-pam-tracker-to-spot-sleep-patterns',
+    cover: 'c-sleep',
+    label: 'App features',
+    tag: 'Tracker',
+    title: "How to use PAM's Tracker to actually spot your baby's sleep patterns",
+    body: "The nap log isn't just for records - it's the data behind PAM's sleep predictions, and understanding it changes how you plan your day.",
+    readMinutes: 5,
+    published: true,
+    heroImage: '/blog-sleep-advice.jpeg',
+    content: {
+      hook: [
+        "One of the most disorienting things about early parenthood is the complete unpredictability of sleep. Not just your own - theirs. You can't plan anything because you never know when the nap is happening, how long it'll last, or when you'll next get a window to shower.",
+        "PAM's Tracker is built partly to solve this. Here's what it does and how to use it properly.",
+      ],
+      sections: [
+        {
+          heading: 'What to log',
+          subheading: 'More data means better predictions',
+          bullets: [
+            "Every nap: start time, end time, how they fell asleep (contact, carrier, cot)",
+            "Night sleep: bedtime, wake times, overnight feeds",
+            "Settling method - especially useful if you're trying different approaches",
+            "Any factors that disrupted sleep: illness, travel, developmental leaps",
+          ],
+        },
+        {
+          heading: 'What PAM does with it',
+          subheading: "The prediction engine behind the nap timer",
+          bullets: [
+            "PAM analyses your logs over time to identify your baby's natural sleep windows",
+            "Nap predictions are shown as suggested start times - not rigid, but based on actual observed patterns",
+            "You'll start to see wake windows emerge: the gap your baby can comfortably stay awake between sleeps",
+            "Bedtime predictions become more accurate as more data comes in",
+          ],
+        },
+        {
+          heading: 'Using predictions in real life',
+          paragraphs: [
+            "Once you can see that your baby tends to need sleep around the same window each morning, you can start to plan around it. Book appointments after the first nap. Plan walks for the beginning of a wake window. Know roughly when you'll have your next stretch of hands-free time.",
+            "It's not perfect - babies are not machines - but having a rough shape to your day is enormously different from having no shape at all.",
+          ],
+        },
+        {
+          heading: 'What patterns to look for',
+          bullets: [
+            "Wake windows that lengthen as your baby gets older (newborns: 45-60 mins; 6 months: 2-3 hours)",
+            "Naps consolidating: more naps, shorter → fewer naps, longer",
+            "Early morning waking trends: often developmental, usually temporary",
+            "Overtiredness signs: shorter naps, harder settling, more night waking",
+          ],
+        },
+      ],
+      closing: {
+        heading: 'The log is the tool',
+        paragraphs: [
+          "The Tracker is only as useful as what you put into it. Even rough logs - 'nap: 10am, woke 11:15am' - build up into a picture over days and weeks. That picture is genuinely useful.",
+          "And on the days when nothing makes sense and sleep is chaos, you can at least see the data and know it won't always be this way.",
+        ],
+      },
+    },
+    relatedTool: { label: 'Explore the Tracker', description: 'Feeds, sleep, nappies and growth - all in one place.', href: '/features' },
+  },
+  {
+    slug: 'voice-command-pam-how-it-works',
+    cover: 'c-voice',
+    label: 'App features',
+    tag: 'Voice Command',
+    title: 'Voice Command: logging without putting the baby down',
+    body: "Hold, talk, done. How PAM's Voice Command feature works, what it can log, and why it's the feature parents reach for most at 3am.",
+    readMinutes: 4,
+    published: true,
+    heroImage: '/voice-note-hero.jpg',
+    content: {
+      hook: [
+        "You have a baby on one arm, a bottle in the other hand, and your phone is somewhere on the other side of the room. You just finished a feed and you have exactly thirty seconds before she falls asleep and you desperately need to remember when it started.",
+        "PAM's Voice Command was built for this exact moment.",
+      ],
+      sections: [
+        {
+          heading: 'How it works',
+          subheading: 'Three seconds, one hand, done',
+          bullets: [
+            "Hold the microphone button anywhere in the app",
+            "Say what happened naturally: 'feed started at 10:15, left side, 20 minutes'",
+            "PAM interprets your words and creates the log entry",
+            "You confirm or edit - but most of the time, it's right",
+          ],
+        },
+        {
+          heading: 'What you can log by voice',
+          bullets: [
+            "Feeds: breast, bottle, pumping - with side, duration and amount",
+            "Nappies: wet, dirty or mixed, with any notes",
+            "Sleep: nap start and end, overnight wake-ups",
+            "Medicine: dose, time, what it was for",
+            "Tasks: 'remind me to call the GP tomorrow morning'",
+            "Milestones: 'she smiled at me today, first real smile'",
+          ],
+        },
+        {
+          heading: 'Why it matters at 3am',
+          paragraphs: [
+            "At 3am, navigating menus and tapping tiny buttons while half-asleep is genuinely hard. Voice Command removes the friction entirely. You speak, the log is made, you go back to whatever you were doing.",
+            "For parents who are breastfeeding, carrying, or simply exhausted, being able to record without putting the baby down changes how often you actually log - which means your data is more accurate, and your predictions get better faster.",
+          ],
+        },
+      ],
+      closing: {
+        heading: 'The smallest feature with the biggest impact',
+        paragraphs: [
+          "Voice Command isn't the flashiest thing in PAM. But it's the one people mention most when they describe what made the difference in the early months.",
+          "Because anything that reduces friction when you're depleted is not a small thing. It's everything.",
+        ],
+      },
+    },
+    relatedTool: { label: 'Try Voice Command', description: 'Hold, talk, done. Logging has never been this easy.', href: '/features' },
+  },
+  {
+    slug: 'pam-baby-book-how-it-works',
+    cover: 'c-memories',
+    label: 'App features',
+    tag: 'Memories',
+    title: "PAM's Baby Book: the milestones you don't have time to write down, written",
+    body: "First smile, first steps, first word - PAM's Baby Book captures the moments as they happen so you're not trying to remember them six months later.",
+    readMinutes: 5,
+    published: true,
+    heroImage: '/memories-why-matters.png',
+    heroImagePosition: 'center top',
+    content: {
+      hook: [
+        "Here's how it usually goes: you buy a baby book before the birth, full of intention. You fill in the first few pages. The pages about week one and the hospital and the first bath. And then life happens, and you don't touch it again until your child is eighteen months old and you're trying to remember when they first sat up and you genuinely cannot.",
+        "PAM's Baby Book works differently. Because it meets you where you actually are.",
+      ],
+      sections: [
+        {
+          heading: 'What goes in automatically',
+          subheading: 'The book that builds as you go',
+          bullets: [
+            "Birth stats pulled from your profile: weight, length, time, delivery details",
+            "Milestones logged in the app populate into the book as they happen",
+            "Photos attached to milestones appear in the relevant section",
+            "Voice notes sit alongside the moment they were recorded",
+          ],
+        },
+        {
+          heading: 'The pages',
+          subheading: 'Everything you would have wanted to remember',
+          bullets: [
+            "Birth day: stats, the room, who was there, what the moment was like",
+            "My Name: what it means, who suggested it, who you almost were",
+            "The Pregnancy: how you found out, the trimesters, the best and worst bits",
+            "My Firsts: smile, giggle, word, tooth, step - logged as they happen",
+            "Month by month recaps: weight, feeding, sleep, what made you laugh",
+          ],
+        },
+        {
+          heading: 'Adding your own memories',
+          paragraphs: [
+            "The Baby Book isn't just auto-populated - you can write in it too. Add the story behind a photo. Record a voice note of their laugh before it changes. Write a letter to your child from this exact moment in time, knowing they'll read it one day.",
+            "These are the things that feel small now and are priceless later.",
+          ],
+        },
+        {
+          heading: 'Yearly Books',
+          subheading: 'A chapter for every year',
+          bullets: [
+            "At the end of each year, PAM compiles a Yearly Book from everything logged",
+            "Photos, milestones, voice notes and memories from that twelve months",
+            "A whole year of your growing child's life, already organised",
+            "Something to look back on together when they're old enough to ask",
+          ],
+        },
+      ],
+      closing: {
+        heading: 'The moments pass quickly',
+        paragraphs: [
+          "The first year especially is a blur. Not because nothing happened - because everything happened, all at once, while you were exhausted. PAM exists partly to hold those moments so they're not lost.",
+          "Open the Baby Book in a few years and you'll be grateful that someone thought to write it all down. Even when you didn't have time.",
+        ],
+      },
+    },
+    relatedTool: { label: 'Explore Memories', description: 'Baby Book, voice notes, photos and letters - all in one place.', href: '/features' },
+  },
+  {
+    slug: 'nap-predictions-how-they-work-pam',
+    cover: 'c-sleep',
+    label: 'App features',
+    tag: 'Tracker',
+    title: 'Nap predictions: how PAM works them out, and why they actually help',
+    body: "PAM's nap predictions aren't a guess - they're based on your baby's own logged patterns. Here's how to get the most out of them.",
+    readMinutes: 5,
+    published: true,
+    heroImage: '/phone-nap.jpg',
+    content: {
+      hook: [
+        "One of the things new parents describe most is the groundhog day feeling of the first months. Every day feels the same but also completely unpredictable. You can't plan anything because you don't know when the nap is coming, or if it will.",
+        "Nap predictions don't eliminate that unpredictability. But they give you enough of a shape to work with.",
+      ],
+      sections: [
+        {
+          heading: 'How the predictions are calculated',
+          paragraphs: [
+            "PAM looks at your logged sleep data - specifically, the gaps between wake time and when your baby next fell asleep. This gap is called a wake window. Over several days of logs, a pattern emerges: most babies have a consistent range of time they can comfortably stay awake before needing sleep.",
+            "PAM uses this to predict the next nap window: based on when they last woke, and their average wake window, it shows you roughly when to start watching for sleep cues.",
+          ],
+        },
+        {
+          heading: 'What affects accuracy',
+          bullets: [
+            "More logs = better predictions. The first few days will be rough estimates.",
+            "Illness, travel and developmental leaps temporarily disrupt the pattern - expect noise during those periods",
+            "Nap length also matters: a short nap often means a shorter wake window before the next one",
+            "The app learns your baby specifically - not a generic average baby",
+          ],
+        },
+        {
+          heading: 'Using predictions practically',
+          subheading: 'What to do with the information',
+          bullets: [
+            "Start your wind-down routine 15-20 minutes before the predicted window",
+            "Plan outings to start at the beginning of a wake window, not the end",
+            "Book appointments for right after a nap, when your baby will be at their best",
+            "Prepare for the nap before the signs of tiredness start - settling is easier when they're tired but not overtired",
+          ],
+        },
+        {
+          heading: 'When predictions feel wrong',
+          paragraphs: [
+            "If predictions feel consistently off, it's often because the wake window is shifting - babies go through several transitions in the first year where their ideal wake window lengthens significantly. This is normal. Keep logging and the predictions will recalibrate.",
+            "And some babies simply don't follow a pattern. If that's yours, the logs still have value - they help you spot illness earlier, track growth correlations, and notice changes over time.",
+          ],
+        },
+      ],
+      closing: {
+        heading: 'A rough shape is better than no shape',
+        paragraphs: [
+          "Nap predictions won't give you a perfect schedule. They give you a rough shape to your day - and in early parenthood, that's genuinely valuable.",
+          "Even being able to say 'nap is probably around 10am, then again around 1' means you can structure the morning. That's not nothing. That's actually a lot.",
+        ],
+      },
+    },
+  },
+  {
+    slug: 'delegating-tasks-smart-checklist-partner',
+    cover: 'c-checklist',
+    label: 'App features',
+    tag: 'Smart Checklist',
+    title: 'How to use the Smart Checklist to actually share the mental load with your partner',
+    body: "The mental load is invisible by nature. PAM makes it visible - and assignable. Here's how the task delegation feature works in practice.",
+    readMinutes: 6,
+    published: true,
+    heroImage: '/checklist-why-matters.png',
+    heroImagePosition: 'center top',
+    content: {
+      hook: [
+        "The mental load problem in parenting is not that one parent is doing more tasks. It's that one parent is doing all the thinking about the tasks. Knowing what needs to happen, when, and making sure it does.",
+        "PAM's task delegation feature is designed to address exactly this. Here's how to use it.",
+      ],
+      sections: [
+        {
+          heading: 'What task delegation actually means',
+          paragraphs: [
+            "In PAM, any task on the Smart Checklist can be assigned to another person in your family - your partner, a co-parent, a carer. When you assign a task, it moves to their checklist and they receive a notification. It's their responsibility now. You can see it's outstanding, but you're not carrying it.",
+            "It sounds simple. The effect is significant.",
+          ],
+        },
+        {
+          heading: 'Setting it up',
+          bullets: [
+            "Invite your partner to PAM through the Family Hub",
+            "They create their own account and join your family group",
+            "Any task can then be assigned to them with one tap",
+            "They see it, get a reminder, and tick it off when done",
+            "You see the tick. No follow-up required.",
+          ],
+        },
+        {
+          heading: 'What to actually delegate',
+          subheading: 'The tasks that work best to share',
+          bullets: [
+            "GP and specialist bookings - whoever has more flexibility that week",
+            "Pharmacy runs for prescriptions or restocking supplies",
+            "Childcare admin: re-enrolment, permission forms, term dates",
+            "Research tasks: comparing prams, finding a lactation consultant, checking MCH wait times",
+            "Registrations: Medicare claims, government payments, immunisation records",
+          ],
+        },
+        {
+          heading: 'The conversation this enables',
+          paragraphs: [
+            "One of the most common patterns in new parenthood is a partner who genuinely wants to help but doesn't know what needs doing. The default becomes asking - which puts the labour of thinking back on the primary carer.",
+            "PAM reverses this. When tasks are visible and assignable, the other parent can see what's outstanding and take something without being told. The app becomes the communication layer. The list replaces the conversation.",
+          ],
+        },
+      ],
+      closing: {
+        heading: 'Sharing the list is sharing the load',
+        paragraphs: [
+          "The mental load isn't just about effort. It's about knowing. PAM makes the knowing shared - the list is there for both of you, updated in real time, with clear ownership of each task.",
+          "You shouldn't have to manage the manager. PAM helps.",
+        ],
+      },
+    },
+    relatedTool: { label: 'See the Smart Checklist', description: "Assign tasks, share the load, see what's done.", href: '/features' },
+  },
+  {
+    slug: 'local-info-pam-finding-services-near-you',
+    cover: 'c-local',
+    label: 'App features',
+    tag: 'Local Info',
+    title: "PAM's Local Info: finding the services near you before you need them in a crisis",
+    body: "Hospitals, MCH centres, GPs who bulk bill, lactation consultants, sleep schools - PAM's Local Info section is curated for Australian parents by state.",
+    readMinutes: 4,
+    published: true,
+    heroImage: '/local-info-why-matters.png',
+    heroImagePosition: 'center top',
+    content: {
+      hook: [
+        "One of the worst moments in early parenthood is needing a service you don't know exists, in a panic, in the middle of the night, with a sick baby and a phone you can barely see through exhaustion.",
+        "PAM's Local Info section is designed so you've already found the services before that moment arrives.",
+      ],
+      sections: [
+        {
+          heading: 'What Local Info includes',
+          subheading: 'Curated for Australian parents, by state',
+          bullets: [
+            "Hospitals and birth centres with after-hours numbers and what to expect at each",
+            "MCH centres in your area with booking information and visit schedules",
+            "GPs and paediatricians - including those who bulk bill or take new patients",
+            "Childcare centres, family day care and kindergartens with CCS information",
+            "Lactation consultants and breastfeeding support lines",
+            "Sleep schools and settling support services",
+            "Postnatal depression and anxiety support: PANDA, beyondblue, local services",
+            "Helplines: Tresillian, Karitane, Maternal and Child Health Line",
+          ],
+        },
+        {
+          heading: 'Why curated beats searched',
+          paragraphs: [
+            "Google gives you everything. Local Info gives you what's relevant, vetted, and organised. When you're looking for a GP who bulk bills newborns in your suburb at 11pm, you don't want fifteen options you then have to research - you want the right answer, quickly.",
+            "PAM's content team researches and updates the Local Info directory regularly. When services change their details, the app reflects it.",
+          ],
+        },
+        {
+          heading: 'The ones to find before you need them',
+          bullets: [
+            "Your nearest emergency department and when to use it vs. a GP",
+            "A lactation consultant you could call if breastfeeding became urgent",
+            "PANDA's number - 1300 726 306 - saved in your phone, not just the app",
+            "Your MCH nurse's direct line or booking link",
+            "A bulk-billing GP who will see a baby same-day",
+          ],
+        },
+      ],
+      closing: {
+        heading: 'Find them now. Use them when you need them.',
+        paragraphs: [
+          "Local Info is the section of PAM you hope you never need urgently - and are deeply relieved exists when you do.",
+          "Take five minutes when things are calm to browse what's near you. Save the numbers that matter. It's a small thing now that is a very large thing later.",
+        ],
+      },
+    },
+    relatedTool: { label: 'Explore Local Info', description: 'Australian services and support, curated by state.', href: '/features' },
+  },
+  {
+    slug: 'immunisation-schedule-australia-pam',
+    cover: 'c-checklist',
+    label: 'App features',
+    tag: 'Smart Checklist',
+    title: "Australia's childhood immunisation schedule: what's due, when, and how PAM keeps you on track",
+    body: "The National Immunisation Program schedule covers your child from birth through to adolescence. PAM pre-populates every appointment so you're ahead of it, not chasing it.",
+    readMinutes: 6,
+    published: true,
+    heroImage: '/blog-hospital-bag.jpeg',
+    content: {
+      hook: [
+        "The Australian childhood immunisation schedule is one of the most important health things you'll manage for your child in the first years of their life. It's also one of the easiest to fall behind on - because it requires you to remember what's due, when, and to book it in advance.",
+        "PAM handles this by pre-populating every immunisation on the schedule the moment your child's date of birth is entered. Here's what's covered and why it matters.",
+      ],
+      sections: [
+        {
+          heading: 'What the schedule covers',
+          subheading: 'The National Immunisation Program in Australia',
+          bullets: [
+            "Birth: Hepatitis B",
+            "6-8 weeks: DTPa, Hib, IPV, Hep B, PCV, Rotavirus",
+            "4 months: DTPa, Hib, IPV, Hep B, PCV, Rotavirus",
+            "6 months: DTPa, Hib, IPV, Hep B, PCV, Rotavirus",
+            "12 months: MMR, Meningococcal ACWY, Hib, Hep A (for eligible children)",
+            "18 months: DTPa, MMR, Varicella, Hep A",
+            "4 years: DTPa, IPV, MMR",
+          ],
+        },
+        {
+          heading: 'How PAM manages this for you',
+          bullets: [
+            "Every vaccination above is added to your Smart Checklist at the right interval from your child's DOB",
+            "Reminders are sent before each appointment is due",
+            "You can add the appointment date once booked so the reminder is pinned to that",
+            "When you tick off a vaccination, the next one on the schedule surfaces automatically",
+            "Late catch-ups are flagged if an appointment is overdue",
+          ],
+        },
+        {
+          heading: 'What to know about immunisation appointments',
+          bullets: [
+            "Most childhood vaccinations are given by your GP - the same one is ideal but not essential",
+            "They're free under the National Immunisation Program",
+            "Your child should be on the Australian Immunisation Register (AIR) - you can check and download their history any time via Medicare online",
+            "Some states and councils require up-to-date immunisations for childcare enrolment",
+            "If your child is unwell on the day, it's okay to reschedule - but do reschedule",
+          ],
+        },
+        {
+          heading: 'After the appointment',
+          paragraphs: [
+            "Post-vaccination reactions are common and usually mild: soreness at the injection site, low-grade fever, unsettled sleep. Paracetamol at the recommended dose for their weight is usually sufficient. Call your GP if the fever is high or the reaction concerns you.",
+            "Adding a note in PAM after each vaccination - which arm, any reaction, how they were - creates a useful record that your future self and future doctors will appreciate.",
+          ],
+        },
+      ],
+      closing: {
+        heading: 'Ahead of it, not behind it',
+        paragraphs: [
+          "Immunisations are the kind of thing that feels easy to track until suddenly it isn't. A busy month, a move, a new GP - and you realise you're not sure if the 12-month vaccines happened.",
+          "PAM keeps the schedule visible and the reminders coming so you're always ahead of it. Because the appointments themselves are easy. It's remembering to make them that's hard.",
+        ],
+      },
+    },
+    relatedTool: { label: 'Open the Smart Checklist', description: 'Every immunisation, pre-scheduled and ready to tick off.', href: '/features' },
+  },
 ]
 
 export function getStoryBySlug(slug: string): Story | undefined {

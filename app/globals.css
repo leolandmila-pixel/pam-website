@@ -531,7 +531,7 @@ section{padding:96px 0}
 .values-section{background:var(--cream);padding-top:40px;padding-bottom:50px}
 .values-section .sec-head .eyebrow{color:var(--blush)}
 .values-section .sec-head h2{color:var(--ink)}
-.values-section .sec-head h2 .em{color:#f9efbd;font-style:italic;text-shadow:2px 2px 0 #6d0014}
+.values-section .sec-head h2 .em{color:var(--ink);font-style:italic;text-shadow:none}
 .values-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:40px;counter-reset:values}
 .value{counter-increment:values;background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 18px;color:var(--ink);display:flex;flex-direction:column;gap:0}
 .value::before{content:"0" counter(values);font-family:var(--display);font-style:italic;font-size:0.9rem;color:var(--blush);display:block;margin-bottom:12px}

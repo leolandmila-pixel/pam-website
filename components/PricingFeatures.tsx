@@ -132,7 +132,7 @@ export default function PricingFeatures() {
         <div className="pfeat-visual pfeat-visual--blush" aria-hidden="true">
           <div className="pfeat-phone">
             <Image
-              src="/Memories.v2.png"
+              src="/4-baby-diary-portrait.png"
               alt=""
               width={222}
               height={480}
